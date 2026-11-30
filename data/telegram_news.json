@@ -2,6 +2,24 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-11-30 23:52",
+      "text": "[모건스탠리, 브로드컴 반도체 업종 최선호주로 선정](https://kr.seekingalpha.com/news/4677304-broadcom-in-focus-as-morgan-stanley-names-it-top-semiconductor-pick)  애널리스트들은 “...",
+      "link": "https://t.me/IDEA_MEMO/28756",
+      "keywords": [
+        "TP"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-11-30 22:42",
+      "text": "ANTHROPIC CEO AMODEI: WE HAVE DELAYED PRETRAINING OF OUR NEXT MODEL BY AT LEAST SIX WEEKS TO IMPROVE ITS SECURITY AND ALIGNMENT. $ANT [...](https://x....",
+      "link": "https://t.me/IDEA_MEMO/28754",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-11-30 20:17",
       "text": ">>삼성전기, 애플의 MLCC 가격 인하 요구를 처음으로 거부한 것으로 알려져… 가격 인상 없이는 전용 생산능력 확보에 경제성 거의 없어  •삼성전기가 처음으로 애플의 가격 인하 요구를 거부하고 MLCC 공급 단가 인상을 요구한 것으로 알려졌음. 그렇지 않을 경우 애플...",
       "link": "https://t.me/IDEA_MEMO/28748",
@@ -37,16 +55,6 @@
       "keywords": [
         "공급",
         "사이클"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-11-30 10:21",
-      "text": "«이번 하락장은  오히려 AI에 대해 깊이 연구하고, 펀더(추정 이익과 수요와 공급, 병목과 기술적 이해)를 더 깊이 아는 사람일수록 더 크게 당했다.»  https://blog.naver.com/mbastudy/224495891783...",
-      "link": "https://t.me/IDEA_MEMO/28727",
-      "keywords": [
-        "수요",
-        "공급"
       ]
     },
     {
@@ -1211,6 +1219,17 @@
     },
     {
       "source": "@EASOBI",
+      "date": "2026-11-30 23:05",
+      "text": "📝 텔레그램 심층 분석 Report (23시 05분) 기준  🌡️ 센티먼트 환호 (+75) 💡 요약 모건스탠리의 강세장 진입 선언과 미국 시장의 상승세가 전반적인 긍정론을 이끌었습니다. AI 인프라 확충, MLCC 시장 성장, 혁신 신약 개발 성공 등 구체적인 호재가 ...",
+      "link": "https://t.me/EASOBI/17406",
+      "keywords": [
+        "상향",
+        "수요",
+        "OP"
+      ]
+    },
+    {
+      "source": "@EASOBI",
       "date": "2026-11-30 19:04",
       "text": "📝 텔레그램 심층 분석 Report (19시 04분) 기준  🌡️ 센티먼트 기대 (+70) 💡 요약 AI 데이터센터 및 반도체 산업의 대규모 투자와 기술 혁신 기대감이 시장을 주도하고 있으며, 정부의 자본시장 활성화 정책이 투자 심리를 개선하는 긍정적인 분위기입니다. ...",
       "link": "https://t.me/EASOBI/17403",
@@ -1313,26 +1332,6 @@
       "link": "https://t.me/EASOBI/17377",
       "keywords": [
         "상향",
-        "수요",
-        "OP"
-      ]
-    },
-    {
-      "source": "@EASOBI",
-      "date": "2026-11-28 11:04",
-      "text": "📝 텔레그램 심층 분석 Report (11시 04분) 기준  🌡️ 센티먼트 낙관적 기대 (+50) 💡 요약 AI, 반도체 및 데이터센터 섹터의 강한 성장 기대감과 블랙프라이데이 온라인 소비 호조가 시장 전반의 긍정적 분위기를 이끌고 있으나, 일부 기업의 재무 리스크와 ...",
-      "link": "https://t.me/EASOBI/17376",
-      "keywords": [
-        "상향",
-        "OP"
-      ]
-    },
-    {
-      "source": "@EASOBI",
-      "date": "2026-11-28 07:04",
-      "text": "📝 텔레그램 심층 분석 Report (07시 04분) 기준  🌡️ 센티먼트 환호 (+50) 💡 요약 블랙프라이데이와 AI/반도체 기술주 강세에 힘입어 미 증시가 상승 마감했으며, 특히 SK하이닉스, 엔비디아, 테슬라 등 주요 기술주가 급등하며 시장 전반에 대한 긍정적 ...",
-      "link": "https://t.me/EASOBI/17374",
-      "keywords": [
         "수요",
         "OP"
       ]
