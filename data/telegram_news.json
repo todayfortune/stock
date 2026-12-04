@@ -2,6 +2,46 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-12-04 20:22",
+      "text": "[**AI 서버 출하량 전망 하향 ― 트렌드포스**](https://www.trendforce.com/presscenter/news/20261204-13338.html)  ➡️트렌드포스가 2027년 AI 서버 출하량 YoY 성장률 전망치를 36% → 30%로 6%p 하...",
+      "link": "https://t.me/IDEA_MEMO/28901",
+      "keywords": [
+        "공급",
+        "YoY"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-04 16:07",
+      "text": "**골드만삭스 \"2027년 반도체 전망: 데이터센터 정점론은 과도, 장비가 성장 주도…투자의견 재조정\"**   골드만삭스는 시장이 AI 데이터센터 배치의 정점을 2027년으로 잘못 반영하고 있다고 지적했다. 11월 미국 선거 이후 텍사스 데이터센터 모라토리엄 우려가 커...",
+      "link": "https://t.me/IDEA_MEMO/28896",
+      "keywords": [
+        "상향",
+        "수요",
+        "공급",
+        "사이클"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-04 16:05",
+      "text": "토큰 수요가 무너지고 있다는 증거는 없다. 📈...",
+      "link": "https://t.me/IDEA_MEMO/28894",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-04 13:40",
+      "text": "Google Gemini Carbon 이후, Hydrogen, Neon까지 출시 일정이 3주만에 빡빡하게 이뤄짐.  해당 모델들 나온 시점부터 생각해보면, 지출액 증가는 A기업의 서비스 사용을 줄이고, B기업의 서비스 사용을 늘린 것이므로, OAI입장으로 생각해볼떄, ...",
+      "link": "https://t.me/IDEA_MEMO/28883",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-12-04 11:00",
       "text": "*OPENAI IS FALLING BEHIND FOURTH-QUARTER INTERNAL TARGETS: WSJ  *OPENAI'S ANNUALIZED REVENUE HAS BEEN ROUGHLY FLAT FOR TWO MONTHS: WSJ [...](https://x...",
       "link": "https://t.me/IDEA_MEMO/28879",
@@ -15,34 +55,6 @@
       "text": "✅ AI가 바꾼 낸드 시장…SK하이닉스, 최소 50% 장기 공급계약 확보  https://www.etoday.co.kr/news/view/2656920?trc=main_list_news...",
       "link": "https://t.me/IDEA_MEMO/28878",
       "keywords": [
-        "공급"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-04 00:20",
-      "text": "HUANG SAYS SMUGGLING IS TOO COMPLEX FOR ONE COMPANY TO STOP [...](https://x.com/DeItaone/status/2128509126808633347)...",
-      "link": "https://t.me/IDEA_MEMO/28859",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-04 00:20",
-      "text": "NVIDIA'S CEO HUANG: NO FIRM ALONE CAN STOP SMUGGLING. $NVDA [...](https://x.com/financialjuice/status/2128509062924976377)...",
-      "link": "https://t.me/IDEA_MEMO/28858",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-03 22:26",
-      "text": "아폴로, 하이퍼스케일러 CAPEX 증가율 2027년부터 급격히 둔화 전망, 2030년 약 2조달러 도달 이후 정체 예상  * AI 인프라 투자의 절대 규모는 향후 수년간 확대되겠지만 투자 증가율은 이미 정점을 통과했을 가능성이 있음. 반도체와 전력설비 등 공급망 기업의...",
-      "link": "https://t.me/IDEA_MEMO/28851",
-      "keywords": [
-        "수요",
         "공급"
       ]
     },
@@ -196,6 +208,16 @@
     },
     {
       "source": "@JAKE8LEE",
+      "date": "2026-12-04 16:06",
+      "text": "기업들도 여기서 주가가 더 빠지면, 스팟도 따라 내려오는 시장이 연출되면, 금융시장의 둔화가 실물시장의 수요 둔화로 읽히게 되고, 시클리컬 산업의 장기성장산업으로의 재평가 찬스를 잃어버릴 것을 알고있는 듯 한 움직임들이죠. 소로스의 재귀성 이론이 이를 설명합니다.   ...",
+      "link": "https://t.me/JAKE8LEE/14698",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@JAKE8LEE",
       "date": "2026-12-03 16:04",
       "text": "**오픈AI, 스페이스X와 신규 계약 체결, Grok Build(구 Cursor)에 Astra 모델 제공**  : 오픈AI는 스페이스X와 새로운 계약을 체결하고, Astra를 포함한 오픈AI 모델을 Grok Build(구 Cursor)에 제공한다고 발표  : 양사는 중...",
       "link": "https://t.me/JAKE8LEE/14692",
@@ -255,24 +277,12 @@
       ]
     },
     {
-      "source": "@JAKE8LEE",
-      "date": "2026-12-02 02:35",
-      "text": "**Asia Beauty : Efficacy, innovation and value reshape the market (J.P.Morgan)**  **한국 – ** 효능과 가성비가 이끄는 글로벌 점유율 확대. **당사는 K-뷰티의 글로벌 부상을 또 하나의 일시적인 유행...",
-      "link": "https://t.me/JAKE8LEE/14669",
+      "source": "@ONE_GOING",
+      "date": "2026-12-04 15:01",
+      "text": "금요일 요약  1) 오픈AI 매출 성장세 둔화 보도→반도체 투자심리 위축(외국인 매도 전환)  2) 코스피는 2주만에 4700에서 5600으로 20% 상승 했었음. (차익실현 물량도 나옴)  3) 다음주 수요일 FOMC, CPI 대기  4) 트럼프는 뉴욕타임즈와의 인터...",
+      "link": "https://t.me/ONE_GOING/4642",
       "keywords": [
-        "공급"
-      ]
-    },
-    {
-      "source": "@JAKE8LEE",
-      "date": "2026-12-02 00:20",
-      "text": "**2027 EM 주식 전망: ”Tech Takes the Crown, Oil Spreads the Wealth“ (JPM)**  **1. 핵심 전망**  • MSCI EM 2027 기본 목표 1,800으로 약 22% 상승 여력. 상승 동력은 주로 이익 성장과 낙폭 과...",
-      "link": "https://t.me/JAKE8LEE/14668",
-      "keywords": [
-        "상향",
-        "수요",
-        "공급",
-        "사이클"
+        "수요"
       ]
     },
     {
@@ -387,6 +397,16 @@
         "수요",
         "공급",
         "수주"
+      ]
+    },
+    {
+      "source": "@DAISHINSTRATEGY",
+      "date": "2026-12-04 14:41",
+      "text": "[장 중 시황] AI 반등의 불씨에 찬물을 끼얹은 OpenAI [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 35분): KOSPI -4.52% 하락 / 5,268.86pt  (KOSDAQ: -5.52% 하락 / 714.38pt, KOSPI200:...",
+      "link": "https://t.me/DAISHINSTRATEGY/6469",
+      "keywords": [
+        "수요",
+        "밸류체인"
       ]
     },
     {
@@ -589,6 +609,36 @@
     },
     {
       "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-04 19:00",
+      "text": "**📝 금주 노다지IR노트 정리** (2026.11.30~2026.12.04)  - 제목을 클릭하면 상세내용을 보실 수 있습니다  🔸 **모닝&마감 브리프** [26.12.02.(수) 뉴스 TOP10 - OCI](https://contents.premium.naver....",
+      "link": "https://t.me/IRNOTE_YSTREET/5796",
+      "keywords": [
+        "수요",
+        "공급",
+        "OP",
+        "수주"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-04 17:01",
+      "text": "**[마감브리프] 26.12.04.(금) 뉴스 TOP10 - SK이노베이션, SK하이닉스, 현대건설, F&F 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261204165918598...",
+      "link": "https://t.me/IRNOTE_YSTREET/5792",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-04 16:01",
+      "text": "**[컨콜노트] LS ELECTRIC, 민주당 집권 이후에도 큰 변화 없음**  ✅ 민주당 집권 이후 데이터센터 수주 관련 변화는 없음  ✅ 내년은 데이터센터 수주 증가와 고객 확장 등으로 더 좋아질 것임  ✅ 순차적으로 증설 중이며 이를 통해 물량을 더 확보할 수 있...",
+      "link": "https://t.me/IRNOTE_YSTREET/5791",
+      "keywords": [
+        "수주"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
       "date": "2026-12-04 12:01",
       "text": "**[컨콜노트] 삼현, 곧 액츄에이터 양산 시작함**  ✅ 액츄에이터 풀라인업을 보유하고 있으며 연말부터 양산을 시작함  ✅ 내년 매출은 당장 자동차 부문에서 수주받은 물량을 통해 성장이 나올 것임  ✅ 2028년부터는 액츄에이터 위주로 성장을 이끌 것임  👉 [전문보...",
       "link": "https://t.me/IRNOTE_YSTREET/5788",
@@ -676,88 +726,6 @@
       "link": "https://t.me/IRNOTE_YSTREET/5775",
       "keywords": [
         "수주"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-02 14:02",
-      "text": "**[컨콜노트] 코세스, 북미 고객사향 수주 순항**  ✅ 4분기는 3분기와 비슷한 실적으로 예상하고 있음  ✅ 북미 고객사향은 2030년까지 계속 수주가 있으며 상향 중임  ✅ 반도체 후공정 본업도 순항 중으로 내년에 추가 수주가 더 있을 것임  👉 [전문보기](ht...",
-      "link": "https://t.me/IRNOTE_YSTREET/5772",
-      "keywords": [
-        "상향",
-        "수주"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-02 13:11",
-      "text": "**[탐방노트] M83, 3분기 최대 실적에 이어 내년 실적은 더 좋을 것**  ✅ 2025년 정치적 이슈로 제작이 올스톱되며 큰 위기를 겪었으나 가장 힘든 구간은 지났고 3분기 최대 실적을 발표했음  ✅ 내년 실적은 올해보다 좋을 것으로 보며, PNT링크는 3분기 말...",
-      "link": "https://t.me/IRNOTE_YSTREET/5771",
-      "keywords": [
-        "수주"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-02 12:01",
-      "text": "**[컨콜노트] 프로텍, 디스펜서 위주로 잘 팔고 있음**  ✅ 디스펜서가 주력 장비로 본딩으로 사업을 넓히고 있음  ✅ 고사양 설비 위주로 팔리면서 마진이 좋아지는 상황임  ✅ 내년에도 디스펜서 중심이겠지만 본딩도 매출이 상향될 것임  👉 [전문보기](https://...",
-      "link": "https://t.me/IRNOTE_YSTREET/5769",
-      "keywords": [
-        "상향"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-02 08:40",
-      "text": "**[모닝브리프] 26.12.02.(수) 뉴스 TOP10 - 빙그레, 비나텍, SK하이닉스, 삼성중공업 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261202084012966fd)...",
-      "link": "https://t.me/IRNOTE_YSTREET/5766",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-01 18:24",
-      "text": "**🔥재야의 고수 ‘선진짱’을 직접 만날 기회!!! 오직 현장에서 느끼는 뜨거운 열기와 압도되는 몰입감!**   언제 다시 기회가 있을지 모르는  📢오프라인 참석 신청은 내일 오후 2시 OPEN!   **⭐️ 빠른 신청, 지금 미리 멤버 가입부터 👇 ****https:...",
-      "link": "https://t.me/IRNOTE_YSTREET/5764",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-01 17:00",
-      "text": "**[마감브리프] 26.12.01.(화) 뉴스 TOP10 - 빙그레, 다올투자증권, SK하이닉스, 기아 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261201165930131mn)...",
-      "link": "https://t.me/IRNOTE_YSTREET/5763",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-01 16:01",
-      "text": "**[컨콜노트] 심텍, 수요가 많아 증설 진행 중**  ✅ 3분기에도 고부가가치 제품 위주로 성장하며 좋은 실적을 기록했음  ✅ 내년에도 고부가가치 제품 위주로 성장하면서 좋은 흐름을 이어갈 것임  ✅ 수요가 많아 증설을 진행 중이며 증설분은 2028년 1분기부터 반영...",
-      "link": "https://t.me/IRNOTE_YSTREET/5762",
-      "keywords": [
-        "수요"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-01 14:01",
-      "text": "**[컨콜노트] 제주항공, LCC 중 대처를 잘하고 있음**  ✅ 3분기는 매출이 증가했고 이익 또한 흑자 전환했음  ✅ 단거리 수요 위주로 운영하고 있으며 신규 항공기로 교체 작업을 진행 중임  ✅ LCC 업체 중 유일하게 수익을 내고 있어 주주환원도 가능할 것임  ...",
-      "link": "https://t.me/IRNOTE_YSTREET/5761",
-      "keywords": [
-        "수요"
-      ]
-    },
-    {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-01 08:40",
-      "text": "**[모닝브리프] 26.12.01.(화) 뉴스 TOP10 - DL, 한화오션, DL이앤씨, 삼성중공업 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261201083914817jp) ...",
-      "link": "https://t.me/IRNOTE_YSTREET/5758",
-      "keywords": [
-        "OP"
       ]
     },
     {
@@ -916,6 +884,65 @@
     },
     {
       "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 17:06",
+      "text": "**『유틸리티/신재생; BAAJA, 앞당겨질 전력 투자의 시간』** 기업분석부 한승훈 ☎️02-3772-2647 기업분석부 최민기 ☎️02-3772-3734  **▶️ 신한생각: 전력 인프라 전반의 수혜. 강도는 차별화**  - BAAJA 통과로 미국 발전·송전 사업의...",
+      "link": "https://t.me/SHINHANRESEARCH/53934",
+      "keywords": [
+        "수요",
+        "공급",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 16:48",
+      "text": "Weekly Guide Book(2026/12/04): AI 불안 지속과 잔존한 긴축 경계 투자전략부 ☎️02-3772-1946  [자산배분] AI 불안 지속과 잔존한 긴축 경계 [경제/금융시장] 양호한 성장에도 제한된 물가 우려 확대  [경제_외환시장] FOMC와 미...",
+      "link": "https://t.me/SHINHANRESEARCH/53933",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 16:22",
+      "text": "『글로벌 이슈; MiniMax M4, H/W 한계를 넘는 S/W 혁신』 글로벌주식팀 최원석 ☎️ 02-3772-2918  - MiniMax M4, 국산 AI 반도체의 한계를 극복하는 SW혁신 - 소프트웨어 기술로 토큰당 KV 캐시 요구량을 전작 대비 75% 절감 - H...",
+      "link": "https://t.me/SHINHANRESEARCH/53932",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 16:21",
+      "text": "[신한투자증권 해외주식팀] 해외주식 Weekly (12월 04일)  ▶ Top Down - 미국: 낙폭 과대 인식과 AI 중장기 성장 기대감에 투자 심리 회복 - 중국: 정부 증시 안정화 조치로 기술주 반등 지속  ▶ Bottom Up - IT H/W: 전력망 우려는 ...",
+      "link": "https://t.me/SHINHANRESEARCH/53931",
+      "keywords": [
+        "수요",
+        "구조적 성장"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 16:05",
+      "text": "국내 주식 마감 시황 - 12월 4일  『추세선&50선 저항에서 하락 장악형 출현』 시황 강진혁 ☎️02-3772-2329  코스피 5,241.55 (-5.01%), 코스닥 711.39 (-5.92%)  하락 추세 돌파 시도 후 매물 소화하며 매도 사이드카  금일 KO...",
+      "link": "https://t.me/SHINHANRESEARCH/53930",
+      "keywords": [
+        "상향",
+        "수요"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 14:40",
+      "text": "**◆ 자동차/철강금속 Weekly (2026.12.04)** → http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355373   **◆ Top Gainers (WoW %)** - 자동차/타이어/부품...",
+      "link": "https://t.me/SHINHANRESEARCH/53929",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
       "date": "2026-12-04 11:15",
       "text": "마켓레이더(12월 4일, 오전)    『KOSPI 7일째 상승, 하락 추세 돌파 목전』 시황 강진혁 ☎02-3772-2329  KOSPI는 2.6% 상승한 5,661.4p. 외국인 6일째 유입+반도체 강세에 7일 연속 상승하며 5,700p 접근 KOSDAQ은 0.1% ...",
       "link": "https://t.me/SHINHANRESEARCH/53928",
@@ -1058,73 +1085,13 @@
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-03 07:35",
-      "text": "『한국 11월 소비자물가; 기저효과의 상하방 압력 공존』 매크로팀 최예찬/하건형 ☎ 02-3772-2635   - 한국 11월 소비자물가 MoM -0.3%, YoY 2.7% 상승 - 석유류와 채소가격 하락 주도. 핵심물가 반등은 기저 영향 - 수요측 물가 상승 압력은 ...",
-      "link": "https://t.me/SHINHANRESEARCH/53905",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-04 16:58",
+      "text": "한국 마켓 클로징(12월 4일)   오픈AI발 '검은 금요일'   # 국내 마감 ▶️ Summary · 코스피 5,241.55(-5.01%), 코스닥 711.39(-5.92%) · 오픈AI 성장 둔화 우려에 외국인 매도 압력 확대, 코스피 매도 사이드카 발동하며 5% ...",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8059",
       "keywords": [
-        "수요",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-03 07:10",
-      "text": "**신한 철강금속/자동차 박광래**  !! 신한 철강금속/자동차 텔레그램 채널 !! → https://t.me/shinhan_park  **:: 신한 철강금속 뉴스 (261203) ::**  **▶ 고려아연 최윤범 회장, 암참 ‘대미 투자 리더십 어워드’ 수상…한미 협...",
-      "link": "https://t.me/SHINHANRESEARCH/53904",
-      "keywords": [
-        "상향",
-        "수요",
-        "공급",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-03 07:10",
-      "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  **:: 신한 자동차 뉴스 (261203) ::**  **▶ 현대차 계열 모셔널, 라스베이거스서 완전 무인 로보택시 상용화**  : ...",
-      "link": "https://t.me/SHINHANRESEARCH/53903",
-      "keywords": [
-        "공급",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-02 17:12",
-      "text": "국내 주식 마감 시황 - 12월 2일  『5일 연속 상승, 연이틀 윗꼬리』 시황 강진혁 ☎️02-3772-2329  코스피 5,348.86 (+1.22%), 코스닥 732.20 (+0.07%)  차익실현 심리에도 KOSPI 5일 연속 상승  금일 KOSPI, KOSDA...",
-      "link": "https://t.me/SHINHANRESEARCH/53902",
-      "keywords": [
-        "수요",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-02 13:37",
-      "text": "**『화장품; K뷰티, 월가의 새로운 투자 테마로 부상』** **기업분석부 박현진 ☎****02-3772-1563**  ▶ 세계 금융 시장에서도 K뷰티 흥행, 재평가 기회 - KBTY는 Indxx K-Beauty Index를 추종하는 패시브 ETF로, 브랜드에 국한하지...",
-      "link": "https://t.me/SHINHANRESEARCH/53901",
-      "keywords": [
-        "수요",
+        "OP",
         "밸류체인"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-02 11:14",
-      "text": "마켓레이더(12월 2일, 오전)    『외국인 순매수 강도, 8월 중순 이후 최대』 시황 강진혁 ☎02-3772-2329  KOSPI는 2.6% 상승한 5,424.0p. 청문회·GTC 등 Nvidia 이슈+BAAJA 하원 통과 속 AI주 반등 지속  KOSDAQ은 1....",
-      "link": "https://t.me/SHINHANRESEARCH/53900",
-      "keywords": [
-        "수요"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-02 08:20",
-      "text": "**<신한생각> ★ Daily 신한 생각 12월 2일 신한투자증권 리서치본부   ▶Top down** - 퀀트분석; Tactical Insight: 디레이팅 이후의 기회 [이정빈] - 한국 수출입; 반도체 중심 수출 호조 지속 [최예찬] - 디지털 자산; 앤트로픽과 양...",
-      "link": "https://t.me/SHINHANRESEARCH/53899",
-      "keywords": [
-        "업사이드"
       ]
     },
     {
@@ -1203,17 +1170,6 @@
       ]
     },
     {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-02 17:01",
-      "text": "한국&중국 마켓 클로징(12월 2일)   이틀 연속 전강후약 & AI 인프라 강세   # 국내 마감 ▶️ Summary · 코스피 5,348.86(+1.22%), 코스닥 732.20(+0.07%) · 외국인 지수 견인 중, 12월 들어 코스피·코스닥 순매수 지속, 기관...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8029",
-      "keywords": [
-        "수요",
-        "OP",
-        "밸류체인"
-      ]
-    },
-    {
       "source": "@JOORINI34",
       "date": "2026-12-03 10:58",
       "text": "12월 1일 미국 하원에서 **「Powering America Act」가 발의됐습니다. **전력기기 섹터에 있어 **BAAJA 법안만큼 중요한 뉴스라 판단돼 공유드립니다.** 공화당과 민주당이 공동 발의한 초당파적 법안으로, 주요 전력산업 단체까지 지지하고 있어 통과 ...",
@@ -1269,6 +1225,28 @@
       "link": "https://t.me/JOORINI34/9380",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@EASOBI",
+      "date": "2026-12-04 19:03",
+      "text": "📝 텔레그램 심층 분석 Report (19시 03분) 기준  🌡️ 센티먼트 공포 (-35) 💡 요약 오픈AI의 매출 증가 둔화 우려 및 양자컴퓨터 암호체계 무력화 공포로 인해 코스피 급락 및 암호화폐 시장 패닉 발생  🗣️ Top 키워드: 비트코인(25), 엔비디아(1...",
+      "link": "https://t.me/EASOBI/17446",
+      "keywords": [
+        "수요",
+        "공급",
+        "OP"
+      ]
+    },
+    {
+      "source": "@EASOBI",
+      "date": "2026-12-04 15:03",
+      "text": "📝 텔레그램 심층 분석 Report (15시 03분) 기준  🌡️ 센티먼트 공포 (-65) 💡 요약 코스피 및 코스닥 시장의 급락과 매도 사이드카 발동, 오픈AI 매출 둔화 쇼크 여파로 인한 투자 심리 위축  🗣️ Top 키워드: 오픈AI(15), 사이드카(12), 비...",
+      "link": "https://t.me/EASOBI/17445",
+      "keywords": [
+        "상향",
+        "쇼크",
+        "OP"
       ]
     },
     {
@@ -1392,6 +1370,45 @@
     },
     {
       "source": "@TOPTOWNQUANT",
+      "date": "2026-12-04 23:37",
+      "text": "└└ U6도 개선됐기에 단순히 고용 쇼크라 볼 수 없는, 오히려 낮은 실업률을 보완하는 이번 11월 고용 발표... 😭  파월 보다도 더 머리 아플 워쉬... 결국 승자는 라가드... 👏👏...",
+      "link": "https://t.me/TOPTOWNQUANT/14013",
+      "keywords": [
+        "쇼크"
+      ]
+    },
+    {
+      "source": "@TOPTOWNQUANT",
+      "date": "2026-12-04 23:20",
+      "text": "**# 11월 미국 고용 - \"ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 🤣\"**  ▪︎ 반복되는 퐁당퐁당 속 지난달이 \"슈퍼 서프라이즈\"였던 만큼, 이번 달의 \"슈퍼 쇼크\"는 그리 놀랍지 않은 상황. 11월 Payroll은 -6k를 기록하며 예상치(+86k)와 이전치(+144k)를 모두 하회...",
+      "link": "https://t.me/TOPTOWNQUANT/14011",
+      "keywords": [
+        "서프라이즈",
+        "쇼크",
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@TOPTOWNQUANT",
+      "date": "2026-12-04 20:25",
+      "text": "└ 2시간 후 발표될 11월 미국 고용은 최근 \"퐁당퐁당의 연속\"이었던 만큼 별 기대 없이 분명 이번달은 \"쇼크\" 발표가 나오겠지만,  애널리스트 직업병 상 무시하려고 해도 궁금해서 안 볼 순 없는 발표치... 😁  (쇼크여도 많이 쇼크여야 12월 FOMC에서 25bp...",
+      "link": "https://t.me/TOPTOWNQUANT/14009",
+      "keywords": [
+        "쇼크"
+      ]
+    },
+    {
+      "source": "@TOPTOWNQUANT",
+      "date": "2026-12-04 20:14",
+      "text": "**# 12월 2째주 롱숏 아이디어 - \"방어주 우위 주간\"**💡  **▪︎ 시총 TOP 3** * 반도체 대형주의 추가적인 이익 모멘텀 가속화는 여전히 부재한 NO POSTION 상황 지속  **▪︎ LONG 특징** * 에코프로비엠과 HMM 모두 CONVICTION...",
+      "link": "https://t.me/TOPTOWNQUANT/14008",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@TOPTOWNQUANT",
       "date": "2026-12-04 07:43",
       "text": "**# 12월 4일 TRUMP DAILY - \"끝나지 않는 이란전쟁\"  ■ 트럼프, 이란전쟁 조기 종결 자신…실제 군사적 충돌은 확대**  * 트럼프 대통령, 3일 미국이 이란을 강력하게 압박하고 있으며 전쟁을 신속하게 끝낼 수 있다고 강조. 피트 헤그세스 국방장관에 ...",
       "link": "https://t.me/TOPTOWNQUANT/14003",
@@ -1413,33 +1430,6 @@
       "date": "2026-12-02 10:09",
       "text": "**# 미국 BAAJA 법안 통과 🔥**  ▪︎ 미 하원, 12월 1일 초당적 에너지, 인프라 인허가 개혁 법안(BAAJA)을 찬성 249표, 반대 176표로 통과 (공화당 202명, 민주당 46명, 무소속 1명이 찬성). 지난 11월 상원에서도 찬성 62표, 반대 3...",
       "link": "https://t.me/TOPTOWNQUANT/13989",
-      "keywords": [
-        "공급"
-      ]
-    },
-    {
-      "source": "@TOPTOWNQUANT",
-      "date": "2026-12-01 07:36",
-      "text": "**# 12월 1일 TRUMP DAILY - \"중국은 막고, 할리우드는 되찾고\"  ■ 미국, 중국 내 기업활동 위험 경고…미·중 정상회담 앞두고 견제 지속**  * 미 국무부·국토안보부·무역대표부(USTR), 30일 중국 내 기업활동 위험에 관한 공동 경고문 발표. 중...",
-      "link": "https://t.me/TOPTOWNQUANT/13982",
-      "keywords": [
-        "공급"
-      ]
-    },
-    {
-      "source": "@TOPTOWNQUANT",
-      "date": "2026-11-30 16:28",
-      "text": "[DAOL퀀트 김경훈] 12월 국내증시 리스크 시그널  **\"건강하지 못한 국내 경기\"**  ■ 국내 경기 모멘텀은 **올 9월 이후 4개월째 둔화 흐름**을 지속. 둔화 속도는 전월에 이어 이번달에도 소폭 완화됐으나, **추세 반전이라는 힌트는 전혀 찾아볼 수 없는 ...",
-      "link": "https://t.me/TOPTOWNQUANT/13977",
-      "keywords": [
-        "수주"
-      ]
-    },
-    {
-      "source": "@TOPTOWNQUANT",
-      "date": "2026-11-30 08:09",
-      "text": "**# 11월 30일 TRUMP DAILY - \"바다에서 육지로\"  ■ 미국, 이란 해상봉쇄 지속…봉쇄 돌파 시도 상선 무력화**  * 미 중부사령부(CENTCOM), 이란 반다르아바스항에서 출항해 미국의 해상봉쇄를 돌파하려던 팔라우 선적 상선 Pacific Arche...",
-      "link": "https://t.me/TOPTOWNQUANT/13975",
       "keywords": [
         "공급"
       ]
@@ -1780,6 +1770,15 @@
     },
     {
       "source": "@SURVIVAL_DOPB",
+      "date": "2026-12-04 14:48",
+      "text": "**클라우드플레어(****$NET****) | RBC 글로벌 테크 컨퍼런스 ** **AI로 인한 사이버보안 취약점 발견 증가**  => 과거 수년간 발견되지 않았던 취약점들이 AI를 통해 드러나면서 **개별 보안 솔루션을 여러 개 사용하는 것보다 Cloudflare 네...",
+      "link": "https://t.me/SURVIVAL_DOPB/13939",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@SURVIVAL_DOPB",
       "date": "2026-12-03 09:47",
       "text": "**샌디스크(****$SNDK****) | UBS 글로벌 테크 & AI 컨퍼런스 ** **최근 NAND 현물가격 하락은 데이터센터 수요 둔화를 의미하지 않으며, 장기공급계약의 가격 하단에서도 약 80%의 매출총이익률을 확보할 수 있는 사업구조를 구축하고 있음.**  *...",
       "link": "https://t.me/SURVIVAL_DOPB/13921",
@@ -1807,42 +1806,6 @@
       "keywords": [
         "수요",
         "공급"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-12-01 08:17",
-      "text": "워낙 상반기까지 모멘텀이 강했었다보니 모멘텀의 체감 가능성에 대해 시장이 격렬하게 반응하고 있지만, 이는 침체와는 다르다.  AI 사이클이 뿌리부터 붕괴해 침체로 진입한다고 보기엔 무리가 있다.   경제주체들은 점점 더 AI에 의존하는 중이며 토큰 사용량은 여전히 빠른...",
-      "link": "https://t.me/SURVIVAL_DOPB/13910",
-      "keywords": [
-        "사이클"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-12-01 08:15",
-      "text": "이번 사이클을 주도했던 투기적 수급이 청산되는 과정에서 기술주 중심으로 시장 낙폭이 컸지만, 고민스러운 지점은 당장 적극적으로 매수를 단행하면서 시세를 끌어줄만한 대안 수급들이 많아보이지 않는다는 점  자사주 매입 정도만이 확실하게 기대할 수 있는 수급이지만 AI Ca...",
-      "link": "https://t.me/SURVIVAL_DOPB/13909",
-      "keywords": [
-        "사이클"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-11-24 21:04",
-      "text": "**🤩****젠슨 황 복귀 후 ****$NVDA**** 애널리스트 동향:**  상향 StoneX: 매수, 목표가 $270 Oppenheimer: 시장 수익률 상회, 목표가 $250 Bernstein: 시장 수익률 상회, 목표가 $200 Melius: 매수  목표가 상향...",
-      "link": "https://t.me/SURVIVAL_DOPB/13906",
-      "keywords": [
-        "상향"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-11-24 21:03",
-      "text": "**🤩****ANTHROPIC과 OPENAI 직원들이 𝗨𝗡𝗥𝗘𝗟𝗘𝗔𝗦𝗘𝗗 𝗔𝗜 𝗠𝗢𝗗𝗘𝗟𝗦를 출시해도 안전한지 의문을 제기**  두 회사 직원들 일부는 그들의 가장 진보된 모델들이 추론 능력이 향상됨에 따라 통제하기 점점 더 어려워지고 있다고 우려하고 있다. Axios...",
-      "link": "https://t.me/SURVIVAL_DOPB/13905",
-      "keywords": [
-        "OP"
       ]
     },
     {
