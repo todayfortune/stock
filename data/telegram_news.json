@@ -2,6 +2,24 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-12-04 11:00",
+      "text": "*OPENAI IS FALLING BEHIND FOURTH-QUARTER INTERNAL TARGETS: WSJ  *OPENAI'S ANNUALIZED REVENUE HAS BEEN ROUGHLY FLAT FOR TWO MONTHS: WSJ [...](https://x...",
+      "link": "https://t.me/IDEA_MEMO/28879",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-04 10:56",
+      "text": "✅ AI가 바꾼 낸드 시장…SK하이닉스, 최소 50% 장기 공급계약 확보  https://www.etoday.co.kr/news/view/2656920?trc=main_list_news...",
+      "link": "https://t.me/IDEA_MEMO/28878",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-12-04 00:20",
       "text": "HUANG SAYS SMUGGLING IS TOO COMPLEX FOR ONE COMPANY TO STOP [...](https://x.com/DeItaone/status/2128509126808633347)...",
       "link": "https://t.me/IDEA_MEMO/28859",
@@ -372,15 +390,6 @@
       ]
     },
     {
-      "source": "@MSTARYUN",
-      "date": "2026-12-01 13:56",
-      "text": "***사우디 1월 OSP 사상 최대 할인 가능성**   - 오늘 로이터 기사에 따르면, 사우디의 1월 OSP가 역대급 할인될 가능성이 있다고 합니다.     - 일부 언론에서는 MoM -1~5$ 추가 할인을 추정하고 있습니다. 12월 OSP가 -7$이니, 언급된 내용이...",
-      "link": "https://t.me/MSTARYUN/11261",
-      "keywords": [
-        "공급"
-      ]
-    },
-    {
       "source": "@DAISHINSTRATEGY",
       "date": "2026-12-04 07:49",
       "text": "안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다. [12월 4일 주요국 이슈] 보내드립니다.  # 미국 엔비디아 CEO 젠슨 황, 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 처음 공개 인정. 젠슨 황은 공...",
@@ -576,6 +585,15 @@
       "link": "https://t.me/DAISHINSTRATEGY/6440",
       "keywords": [
         "밸류체인"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-04 12:01",
+      "text": "**[컨콜노트] 삼현, 곧 액츄에이터 양산 시작함**  ✅ 액츄에이터 풀라인업을 보유하고 있으며 연말부터 양산을 시작함  ✅ 내년 매출은 당장 자동차 부문에서 수주받은 물량을 통해 성장이 나올 것임  ✅ 2028년부터는 액츄에이터 위주로 성장을 이끌 것임  👉 [전문보...",
+      "link": "https://t.me/IRNOTE_YSTREET/5788",
+      "keywords": [
+        "수주"
       ]
     },
     {
@@ -898,6 +916,16 @@
     },
     {
       "source": "@SHINHANRESEARCH",
+      "date": "2026-12-04 11:15",
+      "text": "마켓레이더(12월 4일, 오전)    『KOSPI 7일째 상승, 하락 추세 돌파 목전』 시황 강진혁 ☎02-3772-2329  KOSPI는 2.6% 상승한 5,661.4p. 외국인 6일째 유입+반도체 강세에 7일 연속 상승하며 5,700p 접근 KOSDAQ은 0.1% ...",
+      "link": "https://t.me/SHINHANRESEARCH/53928",
+      "keywords": [
+        "상향",
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
       "date": "2026-12-04 08:03",
       "text": "★ Daily Market Digest - 2026년 12월 4일 시황 강진혁 ☎02-3772-2329  ▶ Daily Review Summary  - 미국 시장은 Jensen Huang 청문회 소화 속 반도체 강세에도 빅테크 부진 등 혼조. S&P500 +0.1%, ...",
       "link": "https://t.me/SHINHANRESEARCH/53925",
@@ -1100,15 +1128,6 @@
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-02 08:01",
-      "text": "**『자동차 - 2026년 현대차·기아 자동차 판매 실적』** **기업분석부 박광래**  **▶️신한생각: 판매량의 차별화에서 수익성의 차별화로** - 합산 내수 판매 -2.3%에도 HEV는 4.2만대(+24.2%), 비중 39.5% 기록. 적용 차종 확대가 ASP·대...",
-      "link": "https://t.me/SHINHANRESEARCH/53898",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
       "source": "@GLOBALMKTINSIGHT",
       "date": "2026-12-04 10:30",
       "text": "마켓 뷰 (12월 4일) ▶ Summary: 7일째 상승은 1월 이후 처음 -코스피  5,646.48(+128.21p, +2.37%), 코스닥 753.62(-2.51p, -0.33%) -코스피 7거래일 연속 상승..개장 초 한 달 만에 5,600선 회복  · 테스: 반...",
@@ -1250,6 +1269,17 @@
       "link": "https://t.me/JOORINI34/9380",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@EASOBI",
+      "date": "2026-12-04 11:03",
+      "text": "📝 텔레그램 심층 분석 Report (11시 03분) 기준  🌡️ 센티먼트 관망 (+25) 💡 요약 반도체 장기 공급 계약 및 AI 관련 호재와 미국 증시의 혼조세가 맞물리며 신중한 탐색 국면 지속  🗣️ Top 키워드: SK하이닉스(18), 테슬라(14), 엔디비아(...",
+      "link": "https://t.me/EASOBI/17444",
+      "keywords": [
+        "공급",
+        "사이클",
+        "OP"
       ]
     },
     {
