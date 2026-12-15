@@ -2,6 +2,45 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-12-15 09:09",
+      "text": "2026.12.15 09:08:12 기업명: 삼성E&A(시가총액: 12조 8,772억) A028050 보고서명: 단일판매ㆍ공급계약체결  계약상대 : 삼성전자(주)  계약내용 : ( 공사수주 ) P5 FAB Ph1 복합동, 그린동, 변전소, 대기방지, 초순수 마감공사  ...",
+      "link": "https://t.me/IDEA_MEMO/29095",
+      "keywords": [
+        "공급",
+        "수주"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-15 07:27",
+      "text": "**FY2Q27 Oracle Conference Call 중**  마이크로소프트는 몇 달 전에 GPU 클러스터 사용 계약을 갱신하지 않겠다고 알려왔습니다. 저희는 **GPU가 반환되기도 전에 마이크로소프트가 지불하던 요금보다 12% 높은 가격으로 새 고객과 계약**했습...",
+      "link": "https://t.me/IDEA_MEMO/29090",
+      "keywords": [
+        "수요",
+        "TP"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-15 07:27",
+      "text": "**FY2Q27 Oracle Conference Call 중**  **컴퓨팅 자원 수요가 공급을 앞지르면서 시장은 여전히 매우 강세를 보이고 있습니다.** 이러한 수요를 바탕으로 이번 분기에 **420억 달러 규모의 신규 클라우드 인프라 계약**을 체결했습니다. 이들 ...",
+      "link": "https://t.me/IDEA_MEMO/29089",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-15 06:22",
+      "text": "$ORCL  | ORACLE Q2 27 EARNINGS:  • ADJ REV: $22.09B (EST $21.31B) • ADJ EPS: $2.04 (EST $1.89) • ADJ OPER INCOME: $9.34B (EST $8.58B) • SEES Q3 ADJ EP...",
+      "link": "https://t.me/IDEA_MEMO/29084",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-12-14 23:51",
       "text": "✅트럼프 행정부, AI 데이터센터용 연방 소유지 4.7만 에이커 이상 개방 추진  CNN(12월 10일 보도) 집계에 따르면 트럼프 행정부는 AI 하이퍼스케일러의 데이터센터 건설을 위해 연방 소유지 4만 7,200에이커(약 191㎢) 이상을 임대 부지로 선정·검토 중인...",
       "link": "https://t.me/IDEA_MEMO/29080",
@@ -26,25 +65,6 @@
       "link": "https://t.me/IDEA_MEMO/29073",
       "keywords": [
         "수요"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-13 20:04",
-      "text": "그럼 \"왜 지금 메모리 현물가 빠지냐?\"는 질문에 대한 셰즈펑(SMIC 창업자)의 답변  1. 메모리 칩은 현재 소비자용이 약 2/3, AI 칩이 1/3이다.  2. **최근 메모리 가격이 빠르게 오르면서 가격 변화에 민감한 소비자용 시장에서는 수요가 위축**되고 있다...",
-      "link": "https://t.me/IDEA_MEMO/29061",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-13 20:04",
-      "text": "범부인 나의 별다른 해석 붙이지 않고 셰즈펑(SMIC 창업자)의 코멘트 그대로..  **\"이것은 거품이 없는 슈퍼사이클이다.\"**  https://blog.naver.com/finex0x/224514181874...",
-      "link": "https://t.me/IDEA_MEMO/29060",
-      "keywords": [
-        "사이클"
       ]
     },
     {
@@ -408,15 +428,6 @@
       ]
     },
     {
-      "source": "@MSTARYUN",
-      "date": "2026-12-10 14:42",
-      "text": "**TSMC 26년 11월 매출 **  ** 5,619억 1,000만 대만달러** **YoY +63.5%, MoM -4.3%**   **2026년 1~11월 누적 매출: 5조 475억 2,000만 대만달러**  - 전년 동기 대비(YoY): **+45.3%**...",
-      "link": "https://t.me/MSTARYUN/11335",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
       "source": "@DAISHINSTRATEGY",
       "date": "2026-12-14 14:48",
       "text": "[장 중 시황] KOSPI 20일선 공방, 오라클·마이크론 실적 대기 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 40분): KOSPI +1.14% 상승 / 5,122.26pt  (KOSDAQ: +3.14% 상승 / 730.13pt, KOSPI...",
@@ -625,15 +636,12 @@
       ]
     },
     {
-      "source": "@DAISHINSTRATEGY",
-      "date": "2026-12-01 14:51",
-      "text": "[장 중 시황] AI 투자심리 회복의 선순환, 수출 호조와 외국인 순매수까지 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 50분): KOSPI +1.99% 상승 / 5,325.10pt  (KOSDAQ: +0.67% 상승 / 741.51pt, K...",
-      "link": "https://t.me/DAISHINSTRATEGY/6459",
+      "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-15 08:41",
+      "text": "**[모닝브리프] 26.12.15.(화) 뉴스 TOP10 - 엠플러스, 기아, 고려아연, GS건설 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261215084019769sh)  ❤...",
+      "link": "https://t.me/IRNOTE_YSTREET/5873",
       "keywords": [
-        "수요",
-        "공급",
-        "YoY",
-        "밸류체인"
+        "OP"
       ]
     },
     {
@@ -780,24 +788,6 @@
       ]
     },
     {
-      "source": "@YAZA_STOCK",
-      "date": "2026-12-08 08:22",
-      "text": "속보: 미 국무부가 전 세계 자금 이체에 사용하는 결제 시스템이 사이버 공격을 받아 가동이 중단됐다.  NBC뉴스는 사안을 잘 아는 관계자 2명을 인용해 이같이 보도했다.  공격 대상은 보안 HTTP 인터넷 파일 전송 시스템(Secure HTTP Internet Fil...",
-      "link": "https://t.me/YAZA_STOCK/12618",
-      "keywords": [
-        "TP"
-      ]
-    },
-    {
-      "source": "@YAZA_STOCK",
-      "date": "2026-12-02 10:16",
-      "text": "**[이그전] ISM제조업지수: ’2차 리스탁킹 사이클‘ 가능성을 말하다 ** 안녕하세요. KB증권 자산배분 이은택입니다.  1) 11월 ISM 제조업지수는 55.4로 예상을 웃돌았습니다. 주인공은 신규주문으로, 56.9으로 이번 AI 사이클 최고치를 찍었습니다.  2...",
-      "link": "https://t.me/YAZA_STOCK/12611",
-      "keywords": [
-        "사이클"
-      ]
-    },
-    {
       "source": "@DH_FINANCE",
       "date": "2026-12-14 07:51",
       "text": "은행 11월 여수신: 조달 포트폴리오의 악화가 문제 (URL: https://buly.kr/4513R7P)  ● 여신(이하 YoY, +4.8%) 법인 중기: 6개월 연속 +6% 자영업자: 21개월째 1% 이하 유지 대기업: 월 중 5조원 증가하며 7개월째 증가율 상승세...",
@@ -867,12 +857,63 @@
       ]
     },
     {
-      "source": "@DH_FINANCE",
-      "date": "2026-11-13 07:49",
-      "text": "삼성화재: 예상 수준의 실적 (URL: https://buly.kr/90e5fAD) Tp 그대로, 상승여력 넓어져서 Buy 상향  한화생명: 비연속적 요인에 의한 적자 (URL: https://buly.kr/jcTYpa) Tp 하향, 상승여력 넓어서 Buy 유지...",
-      "link": "https://t.me/DH_FINANCE/4195",
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 10:33",
+      "text": "마켓레이더(12월 15일, 오전)    『Oracle 실적 vs 우려 충돌, 위태로운 오천피』 시황 강진혁 ☎02-3772-2329  KOSPI는 2.8% 하락한 4,987.0p. Oracle 호실적에도 RPO·FCF 우려에 20일선 이탈&5,000p 하회 KOSDAQ...",
+      "link": "https://t.me/SHINHANRESEARCH/54044",
       "keywords": [
-        "상향"
+        "수요",
+        "YoY",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 08:00",
+      "text": "★ Daily Market Digest - 2026년 12월 15일 시황 강진혁 ☎02-3772-2329  ▶ Daily Review Summary  - 미국 시장은 Oracle 실적 경계 속 기술주·금융주 중심 매물 출회되며 위험 회피 심화. S&P500 -1.2%,...",
+      "link": "https://t.me/SHINHANRESEARCH/54042",
+      "keywords": [
+        "YoY"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 07:46",
+      "text": "『국내크레딧; Weekly Credit Monitor』 신용분석 차주희/김상인 ☎️02-3772-2653  -국고채 금리 급락, 신용 스프레드 확대 -발행시장: 공사채 순상환됐으나 여타 섹터 큰 폭 순발행 -유통시장: 기금/공제 순매도에도 전반적 투자 수요 양호. 보험...",
+      "link": "https://t.me/SHINHANRESEARCH/54039",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 07:45",
+      "text": "신한 해외주식 데일리(12/15) \"G20 AI 규제 논의와 투자자금 조달 우려에 하락\"  ▶️ 특징주 [로켓랩(+1.9%)] 비아샛과 스페이스42의 합작 위성통신 사업인 에콰티스에 위성 160기 플랫폼 공급하는 5.91억달러 계약 확보. 추가 위성 구매 옵션 최대 1...",
+      "link": "https://t.me/SHINHANRESEARCH/54038",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 06:38",
+      "text": "**신한 철강금속/자동차 박광래**  !! 신한 철강금속/자동차 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 철강금속 뉴스 (261215) ::  **▶ 中 열연강판價, 2주 상승분 단숨에 반납…3,100위안대 중반 추락** : 1...",
+      "link": "https://t.me/SHINHANRESEARCH/54036",
+      "keywords": [
+        "수요",
+        "공급",
+        "YoY",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-15 06:38",
+      "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261215) ::  **▶ 제조업 덮친 해킹 공포… 보스턴다이나믹스, C레벨 보안책임자 영입** : 보스턴...",
+      "link": "https://t.me/SHINHANRESEARCH/54035",
+      "keywords": [
+        "수요",
+        "공급"
       ]
     },
     {
@@ -1042,105 +1083,23 @@
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-14 06:37",
-      "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261214) ::  **▶️ 美 신차 판매 7% 줄어도…기아는 2000불 더 받고, 더 많이 팔았다** :...",
-      "link": "https://t.me/SHINHANRESEARCH/54014",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-15 10:20",
+      "text": "마켓 뷰 (12월 15일) ▶ Summary: 보름만에 위협받는 5천 - 코스피 5,021.74(-109.50p, -2.13%), 코스닥 731.25(-2.92p, -0.40%) - 장 초반 외국인 매도 빠르게 확대..코스피 5천선 위협  · 휴머노이드: CES 기대감...",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8112",
       "keywords": [
-        "수요",
-        "TP",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 16:58",
-      "text": "국내 주식 마감 시황 - 12월 11일  『AI 넘어 자산시장 전반 Risk-off 확산』 시황 강진혁 ☎️02-3772-2329  코스피 5,064.32 (-5.36%), 코스닥 707.88 (-3.53%)  Risk-off 가운데 AI 악재에 KOSPI 매도 사이드...",
-      "link": "https://t.me/SHINHANRESEARCH/54013",
-      "keywords": [
-        "수요",
-        "공급",
-        "OP",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 16:42",
-      "text": "『플래닛 랩스 (PL.US); 역대 최대 수주로 내년 가시성 확보』 글로벌주식팀 이주은 ☎️ 02-3772-4459  - 매출 하향보단 수익성 개선, 수주 확대가 중요 - 3Q26 Review: 국방·정보에 이어 상업 부분까지 성장 확대 - 역대 최대 규모 4.5억유로...",
-      "link": "https://t.me/SHINHANRESEARCH/54012",
-      "keywords": [
-        "수주"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 16:41",
-      "text": "Weekly Guide Book(2026/12/11); 긴축 경계 속 AI 변동성 확대 투자전략부 ☎️ 02-3772-1946  [경제·금융시장] 연준 인상 경로 상향, 미국 물가 더딘 안정 [외환시장] ECB와 BOJ 주목. 원/달러 수급 공방 [주식_해외] 미국: ...",
-      "link": "https://t.me/SHINHANRESEARCH/54011",
-      "keywords": [
-        "상향"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 15:57",
-      "text": "[신한투자증권 해외주식팀] 해외주식 Weekly (12월 11일)   ▶️ Top Down  - 미국: 매파적 연준과 AI 투자 지속 가능성 우려에 변동성 지속 - 중국: 정부의 내수 경기 부양 및 기술 자립 의지 재확인  ▶️ Bottom Up  - IT H/W: 데...",
-      "link": "https://t.me/SHINHANRESEARCH/54010",
-      "keywords": [
-        "상향",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 14:10",
-      "text": "『신한 Econ Check-up; 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점검』 매크로팀 하건형/문서현 ☎️ 02-3772-1946  Review: 연준 인상 경로 상향, 미국 물가 더딘 안정 Preview: 미국 비용 전가 압력 가늠 속 주요국 인상 경로 점...",
-      "link": "https://t.me/SHINHANRESEARCH/54009",
-      "keywords": [
-        "상향"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 11:05",
-      "text": "마켓레이더(12월 11일, 오전)    『AI 자본제약 본격화, 재차 20일선 테스트』 시황 강진혁 ☎02-3772-2329  KOSPI는 4.5% 하락한 5,109.6p. 여전한 인플레 부담과 AI 자본제약 우려 속 반도체 중심 Risk-off KOSDAQ은 3.2%...",
-      "link": "https://t.me/SHINHANRESEARCH/54008",
-      "keywords": [
-        "공급",
-        "YoY",
         "밸류체인"
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 09:40",
-      "text": "**◆ 자동차/철강금속 Weekly (2026.12.11)** → http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355475 ** ** **◆ Top Gainers (WoW %)** - 자동차/타이...",
-      "link": "https://t.me/SHINHANRESEARCH/54007",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-15 07:36",
+      "text": "글로벌 마켓 브리핑(12월 15일) ▶’전강 후약’ 미국 증시, S&P500 7천선 재이탈  *Key Indices 1. 미국증시 주요지수 -다우존스 산업평균: 48,499.55/ -1.01% - S&P500: 6,984.58/ -1.15% - 나스닥 종합: 23,30...",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8111",
       "keywords": [
         "수요",
-        "공급",
-        "YoY",
-        "밸류체인"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 08:36",
-      "text": "**<신한생각> ★ Daily 신한 생각 12월 11일 신한투자증권 리서치본부**   ▶️**Top down** - 국내시황 Weekly; 신한 M.R.I: 침투율로 읽는 기술 사이클, 인프라에서 서비스로 [강진혁] - 채권전략; 셧다운 가능성과 대응 전략 [김찬희] ...",
-      "link": "https://t.me/SHINHANRESEARCH/54006",
-      "keywords": [
-        "사이클"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-11 08:07",
-      "text": "**『지아이이노베이션 (358570,KQ) - NDR 후기: 근거 있는 자신감』** **기업분석부 엄민용, 윤석현 ☎️ ****02-3772-1546**  **▶️ 신한생각: GI-101A 기술이전 성사 시, 기대 파이프라인 모두 재평가** 2027년은 임상 결과 진전...",
-      "link": "https://t.me/SHINHANRESEARCH/54005",
-      "keywords": [
-        "서프라이즈",
-        "YoY"
+        "QoQ",
+        "수주"
       ]
     },
     {
@@ -1320,28 +1279,6 @@
         "이닛",
         "OP",
         "밸류체인"
-      ]
-    },
-    {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-09 10:07",
-      "text": "당사 **[일본 주식전략]** 첫 이닛 자료입니다. 많은 관심을 갖고 지켜봐주시기 바랍니다....",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8082",
-      "keywords": [
-        "이닛"
-      ]
-    },
-    {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-09 10:03",
-      "text": "마켓 뷰 (12월 9일) ▶ Summary: 반도체↓, 로봇↑ -코스피  5,309.26(-19.15p, -0.36%), 코스닥 725.63(-3.90p, -0.53%) -국내증시 외국인∙기관 동반 매도에도 하락 출발 후 낙폭 축소  · 삼성공조: 삼성전자, 미국 데이...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8080",
-      "keywords": [
-        "공급",
-        "OP",
-        "QoQ",
-        "YoY",
-        "수주"
       ]
     },
     {
@@ -1631,12 +1568,16 @@
       ]
     },
     {
-      "source": "@TOPTOWNQUANT",
-      "date": "2026-12-04 23:37",
-      "text": "└└ U6도 개선됐기에 단순히 고용 쇼크라 볼 수 없는, 오히려 낮은 실업률을 보완하는 이번 11월 고용 발표... 😭  파월 보다도 더 머리 아플 워쉬... 결국 승자는 라가드... 👏👏...",
-      "link": "https://t.me/TOPTOWNQUANT/14013",
+      "source": "@MERITZ_RESEARCH",
+      "date": "2026-12-15 07:56",
+      "text": "📮[메리츠증권 전기전자/IT부품 양승수, 김지오]  다원넥스뷰(323350)  Corp day 후기: 프로브카드 슈퍼사이클의 숨겨진 주역  (Feat. CPO)   - 12월 9일 당사는 다원넥스뷰와 Corp Day를 진행했으며, 동사의 핵심 기술 경쟁력과 주요 장비별...",
+      "link": "https://t.me/MERITZ_RESEARCH/45345",
       "keywords": [
-        "쇼크"
+        "수요",
+        "공급",
+        "사이클",
+        "YoY",
+        "수주"
       ]
     },
     {
@@ -1742,13 +1683,22 @@
       ]
     },
     {
-      "source": "@MERITZ_RESEARCH",
-      "date": "2026-12-09 17:55",
-      "text": "📮[메리츠증권 조선/방산 배기연] 2026.12.9 (수)  조선 D-day 27.1.10  **▶ 한화오션의 LNG선 10척 깜짝 수주, 그러나 신중론이 더욱 강화**  - 금일 한화오션이 수주 공시한 LNG선 10척은 물량 측면에서는 매우 반가웠으나, 척 당 2.4...",
-      "link": "https://t.me/MERITZ_RESEARCH/45313",
+      "source": "@SKSRESEARCH",
+      "date": "2026-12-15 08:04",
+      "text": "**SK증권 아침에 슥_2026.12.15**  **미국 - AI 규제 논의와 옵션 수급에 기술주 중심 하락 **ㆍ G20 AI 규제 논의와 연준 인사 매파 발언에 S&P500 7,000선 하회, 엔비디아·금융주 약세 ** ** **유럽 - 광산·방산주 약세 속 혼조 ...",
+      "link": "https://t.me/SKSRESEARCH/9596",
       "keywords": [
-        "사이클",
-        "수주"
+        "수요"
+      ]
+    },
+    {
+      "source": "@SKSRESEARCH",
+      "date": "2026-12-15 07:59",
+      "text": "[SK증권 미래산업/미드스몰캡] Analyst 허선재/02-3773-8197  ▶️아우토크립트 (331740/KQ) / Not Rated  ★피지컬 AI 보안의 대표 수혜주  **[차량 보안 강자, 피지컬 AI 보안으로 확장]** - 아우토크립트는 차량 설계부터 양산까...",
+      "link": "https://t.me/SKSRESEARCH/9594",
+      "keywords": [
+        "수요",
+        "YoY"
       ]
     },
     {
@@ -1871,48 +1821,6 @@
       ]
     },
     {
-      "source": "@SKSRESEARCH",
-      "date": "2026-12-04 07:56",
-      "text": "**[SK증권 미래산업/미드스몰캡] Analyst 나승두** (nsdoo@sks.co.kr/3773-8891) ** ** ** ** **ESG스냅샷 - 발전 설비에서 계통으로의 관심 이동**   - 지난 12월 1일, 미국은 BAAJA 법안 하원 통과, 12월 2일 E...",
-      "link": "https://t.me/SKSRESEARCH/9565",
-      "keywords": [
-        "수요",
-        "OP",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SKSRESEARCH",
-      "date": "2026-12-03 08:53",
-      "text": "[ SK증권 박형우, 정영환 ] IT하드웨어 / 배터리  **갤럭시 A 오더컷: 다음은 애플?  🎯 결론 - 갤럭시 A 시리즈 오더컷 시작 - 주요 세트업체 전략은 '수익성 확보'로 이동 - 향후 핵심 지표는 애플의 오더컷 ** 📌 4분기, 갤럭시 A 시리즈 오더컷 -...",
-      "link": "https://t.me/SKSRESEARCH/9564",
-      "keywords": [
-        "YoY",
-        "밸류체인"
-      ]
-    },
-    {
-      "source": "@SKSRESEARCH",
-      "date": "2026-12-03 08:51",
-      "text": "[SK증권 ESG/통신서비스/지주 최관순] (ks1.choi@sks.co.kr/3773-8812)  **▶️ SK(A034730) 매수/800,000원 SK에코플랜트 완전자회사 편입의 기대효과**  **SK에코플랜트 완전자회사 편입 추진** SK는 비상장자회사인 SK에...",
-      "link": "https://t.me/SKSRESEARCH/9563",
-      "keywords": [
-        "상향",
-        "YoY",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SKSRESEARCH",
-      "date": "2026-12-03 08:36",
-      "text": "**SK증권 Research Signature #6  다변수 방정식: 2027년 챙겨야 할 변수들 ** ‘다변수 방정식: 2027년 챙겨야 할 변수들’은 2027년 금융시장의 방향을 가를 12개 변수를 매크로, 주식, 채권, 크레딧 네 영역에서 골라 점검한 자료입니다....",
-      "link": "https://t.me/SKSRESEARCH/9562",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
       "source": "@SURVIVAL_DOPB",
       "date": "2026-12-15 00:10",
       "text": "**Coherent (COHR): BofA Vivek Arya – 𝐁𝐮𝐲(상향), 𝐏𝐓 $𝟑𝟐𝟓(상향) ** Rating = Buy (Upgraded from Neutral) Price Target = $325 (이전 $240 → +35.4%) Reference Pri...",
@@ -2020,6 +1928,17 @@
       "keywords": [
         "수요",
         "공급"
+      ]
+    },
+    {
+      "source": "@HEDGECAT0301",
+      "date": "2026-12-15 07:46",
+      "text": "[12/15, 장 시작 전 생각:  AI 불안 & 수급 불안, 키움 한지영]  - 다우 -1.0%, S&P500 -1.2%, 나스닥 -1.2% - 마이크론 -2.3%, 엔비디아 -3.0%, 오라클 +1.5%(시간외 강보합) - 미 10년물 금리 4.83%, WTI 76...",
+      "link": "https://t.me/HEDGECAT0301/3028",
+      "keywords": [
+        "수요",
+        "밸류체인",
+        "수주"
       ]
     },
     {
