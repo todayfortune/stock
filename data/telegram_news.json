@@ -2,6 +2,15 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-12-16 21:09",
+      "text": "**블룸버그) AI, 마침내 차세대 킬러 애플리케이션을 찾았다**  **AI의 차세대 킬러 애플리케이션은 해킹과 사이버보안이 될 수 있다.**  **지난 2년간 코딩은 AI의 가장 큰 기업용 활용 분야였다**. 그러나 AI 기업들은 그다음을 이을 기업용 킬러 애플리케이...",
+      "link": "https://t.me/IDEA_MEMO/29145",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-12-16 17:15",
       "text": "💻 **브룩필드 \"GPU 가진 곳은 금광 깔고 앉은 셈\"… AI DC 공급 대비 수요 5배**  https://www.hankyung.com/article/202612149609r  네이버 AI 팩토리에 투자하는 브룩필드자산운용이 AI 데이터센터 과잉투자 우려에 선을 ...",
       "link": "https://t.me/IDEA_MEMO/29134",
@@ -17,15 +26,6 @@
       "link": "https://t.me/IDEA_MEMO/29122",
       "keywords": [
         "사이클"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-16 09:57",
-      "text": "**대만 언론의 메모리 가격 동향 보도**  소비자 전자제품 수요가 부진한 가운데 중국 본토 유통업체들이 보유 재고를 시장에 풀면서, **낸드플래시 현물가격은 9월 이후 약 40% 하락**했습니다. 애널리스트들은 **계약가격도 2027년 1분기부터 하락하기 시작할 것*...",
-      "link": "https://t.me/IDEA_MEMO/29114",
-      "keywords": [
-        "수요"
       ]
     },
     {
@@ -685,15 +685,6 @@
       "link": "https://t.me/IRNOTE_YSTREET/5863",
       "keywords": [
         "공급"
-      ]
-    },
-    {
-      "source": "@YAZA_STOCK",
-      "date": "2026-12-15 16:43",
-      "text": "마감 시황, EWY 급락 해프닝 더해지며  오라클 실적, 가이던스 예상 상회 매출 221억달러, 예상 213억달러 상회 EPS 2.04달러. 예상 1.89달러 상회 클라우드 매출 80% 증가한 143억달러 문제는 자본 지출 논란은 여전 자본 지출 308억달러. FCF ...",
-      "link": "https://t.me/YAZA_STOCK/12654",
-      "keywords": [
-        "수주"
       ]
     },
     {
@@ -1489,6 +1480,24 @@
     },
     {
       "source": "@SURVIVAL_DOPB",
+      "date": "2026-12-16 22:41",
+      "text": "$META 메타의 앤디 스톤, 데이터센터에 대해: 올해 말 전에 2026년 용량 수요를 이미 충족했으며, 2027년 용량을 위한 건설도 이미 진행 중...",
+      "link": "https://t.me/SURVIVAL_DOPB/13992",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@SURVIVAL_DOPB",
+      "date": "2026-12-16 21:31",
+      "text": "**블룸버그) AI, 마침내 차세대 킬러 애플리케이션을 찾았다**  **AI의 차세대 킬러 애플리케이션은 해킹과 사이버보안이 될 수 있다.**  **지난 2년간 코딩은 AI의 가장 큰 기업용 활용 분야였다**. 그러나 AI 기업들은 그다음을 이을 기업용 킬러 애플리케이...",
+      "link": "https://t.me/SURVIVAL_DOPB/13987",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@SURVIVAL_DOPB",
       "date": "2026-12-16 20:55",
       "text": "**클라우드플레어(NET): Bernstein ** => **Perform(유지), PT $363(상향)**  Rating: Market Perform 유지 Price Target: $265 → $363 (+37.0%) Current Price: $343.54 (202...",
       "link": "https://t.me/SURVIVAL_DOPB/13984",
@@ -1553,36 +1562,6 @@
       "keywords": [
         "공급",
         "사이클"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-12-10 15:04",
-      "text": "**코히어런트(****$COHR****) | Barclays 글로벌 테크 컨퍼런스 ** AI 데이터센터의 광통신 수요 둔화는 전혀 관찰되지 않고 있으며, **2027년 생산 물량은 사실상 모두 예약**된 상태임. 대형 고객들은 이미 2028년 물량을 확보하고 있으며, ...",
-      "link": "https://t.me/SURVIVAL_DOPB/13962",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-12-08 22:09",
-      "text": "**UBS – 데이터센터 채널 체크: 전력 공급 부족이 여전히 AI 성장을 제한하고 있음**  **Key Takeaways** • AI 수요의 펀더멘털은 전반적으로 견조하나, 전력 인프라 공급 부족이 성장의 핵심 병목으로 작용 • **2027~2028년 반도체 수요와 ...",
-      "link": "https://t.me/SURVIVAL_DOPB/13957",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
-      "source": "@SURVIVAL_DOPB",
-      "date": "2026-12-08 21:43",
-      "text": "**Micron Technology (MU): Stifel Brian Chin – 𝐁𝐮𝐲(유지), 𝐏𝐓 $𝟏,𝟎𝟎𝟎(하향)**  Rating = Buy (유지) Price Target = $1,000 (이전 $1,500 → 33.33% 하향) Current Price ...",
-      "link": "https://t.me/SURVIVAL_DOPB/13956",
-      "keywords": [
-        "수요",
-        "공급"
       ]
     },
     {
