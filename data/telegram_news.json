@@ -67,17 +67,6 @@
       ]
     },
     {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-17 23:30",
-      "text": "**세르게이 브린 주도의 구글 AI 전략 재편, RSI 선점에 컴퓨팅 자원 집중**  : 구글 공동창업자 세르게이 브린은 공식 경영진 직책 없이도 AI 전략의 핵심 인물로 부상. 개별 프로젝트의 컴퓨팅 자원 배분에 직접 관여하며, 일방적인 의사결정 과정에서 순다르 피차...",
-      "link": "https://t.me/IDEA_MEMO/29207",
-      "keywords": [
-        "사이클",
-        "TP",
-        "YoY"
-      ]
-    },
-    {
       "source": "@MASSITRADING",
       "date": "2026-11-17 20:17",
       "text": "🎯 **[Citizens Mark Lehman, NVIDIA 중국 매출·의회 규제 질문 공세 예상]** Citizens Mark Lehman, NVIDIA 실적 발표에서 ‘진정·안정’ 메시지와 backlog·글로벌 수요를 강조하되 Q&A에서 중국 관련 질문이 집중될 것...",
@@ -223,6 +212,16 @@
       "link": "https://t.me/MASSITRADING/213064",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@JAKE8LEE",
+      "date": "2026-12-18 15:00",
+      "text": "[메리츠증권 반도체/디스플레이 김선우]  Micron: FY1Q27리뷰 (1) 관성적 우려의 일시 마찰 구간  - 마이크론은 FY1Q27 실적 컨퍼런스 (=CY4Q26)를 통해 시장 기대치를 능가하는 견조한 실적을 발표  - 한편 차분기 가이던스의 경우 시장 기대 수준...",
+      "link": "https://t.me/JAKE8LEE/14876",
+      "keywords": [
+        "수요",
+        "공급"
       ]
     },
     {
@@ -417,6 +416,16 @@
       "link": "https://t.me/MSTARYUN/11366",
       "keywords": [
         "공급"
+      ]
+    },
+    {
+      "source": "@DAISHINSTRATEGY",
+      "date": "2026-12-18 14:38",
+      "text": "[장 중 시황] 마이크론 셀온에 반도체 숨고르기, 비반도체 순환매 강화 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -0.17% 하락 / 5,144.73pt  (KOSDAQ: +0.73% 상승 / 748.87pt, KOSP...",
+      "link": "https://t.me/DAISHINSTRATEGY/6498",
+      "keywords": [
+        "수요",
+        "수주"
       ]
     },
     {
@@ -753,21 +762,21 @@
       ]
     },
     {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-16 08:40",
-      "text": "**[모닝브리프] 26.12.16.(수) 뉴스 TOP10 - SK하이닉스, 대신증권, 쓰리빌리언, LG이노텍 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261216083905961...",
-      "link": "https://t.me/IRNOTE_YSTREET/5883",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
       "source": "@YAZA_STOCK",
       "date": "2026-12-18 08:58",
       "text": "마이크론 실적에서 나온 꽤 중요한 얘기  같은 양의 비트를 생산하는 데 HBM이 범용 DRAM보다 얼마나 웨이퍼를 더 소모하는지 나타내는 비율인 Trade Ratio 수치를 구체적으로 공개했는데요  HBM3E의 웨이퍼 소모량은 3배, HBM4E는 4배, HBM5는 5배...",
       "link": "https://t.me/YAZA_STOCK/12692",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@DH_FINANCE",
+      "date": "2026-12-18 14:54",
+      "text": "은행 10월 연체율: 당분간 신규 연체 규모를 관심 있게 볼 필요 (URL: https://buly.kr/58VcsNI)  ● '26년 10월말 연체율 0.65%(+7bp YoY)로 상승 - 법인 중기 1.02% (+9bp YoY) - 자영업자 0.82% (+10bp ...",
+      "link": "https://t.me/DH_FINANCE/4241",
+      "keywords": [
+        "YoY"
       ]
     },
     {
