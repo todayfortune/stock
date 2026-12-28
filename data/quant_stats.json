@@ -1,15 +1,15 @@
 {
   "2차전지": {
-    "slope": -0.44318008065045944,
-    "intercept": 4.770725272939945,
+    "slope": -0.44601617014788597,
+    "intercept": 4.790006538696362,
     "count": 5,
     "items": [
       {
         "code": "003670",
         "name": "포스코퓨처엠",
-        "pbr": 3.69,
+        "pbr": 3.7,
         "roe": 0.11,
-        "residual": -1.031,
+        "residual": -1.04,
         "is_undervalued": true
       },
       {
@@ -17,45 +17,45 @@
         "name": "LG이노텍",
         "pbr": 1.42,
         "roe": 5.9,
-        "residual": -0.735,
+        "residual": -0.738,
         "is_undervalued": true
       },
       {
         "code": "003490",
         "name": "대한항공",
         "pbr": 0.99,
-        "roe": 7.18,
-        "residual": -0.597,
+        "roe": 7.17,
+        "residual": -0.603,
         "is_undervalued": true
       },
       {
         "code": "010130",
         "name": "고려아연",
-        "pbr": 1.85,
-        "roe": 7.93,
-        "residual": 0.594,
+        "pbr": 1.84,
+        "roe": 7.94,
+        "residual": 0.593,
         "is_undervalued": false
       },
       {
         "code": "247540",
         "name": "에코프로비엠",
-        "pbr": 5.53,
+        "pbr": 5.56,
         "roe": 2.28,
-        "residual": 1.77,
+        "residual": 1.787,
         "is_undervalued": false
       }
     ]
   },
   "금융": {
-    "slope": 0.018245202236831185,
-    "intercept": 0.5528593663925667,
+    "slope": 0.018775427256906705,
+    "intercept": 0.5487355517694376,
     "count": 14,
     "items": [
       {
         "code": "138930",
         "name": "BNK금융지주",
         "pbr": 0.39,
-        "roe": 7.16,
+        "roe": 7.17,
         "residual": -0.293,
         "is_undervalued": true
       },
@@ -63,48 +63,48 @@
         "code": "024110",
         "name": "기업은행",
         "pbr": 0.41,
-        "roe": 7.04,
+        "roe": 7.02,
         "residual": -0.271,
-        "is_undervalued": true
-      },
-      {
-        "code": "001450",
-        "name": "현대해상",
-        "pbr": 0.7,
-        "roe": 19.66,
-        "residual": -0.212,
         "is_undervalued": true
       },
       {
         "code": "003540",
         "name": "대신증권",
-        "pbr": 0.44,
-        "roe": 4.59,
-        "residual": -0.197,
+        "pbr": 0.43,
+        "roe": 4.51,
+        "residual": -0.203,
+        "is_undervalued": true
+      },
+      {
+        "code": "001450",
+        "name": "현대해상",
+        "pbr": 0.72,
+        "roe": 19.83,
+        "residual": -0.201,
         "is_undervalued": true
       },
       {
         "code": "071050",
         "name": "한국금융지주",
         "pbr": 0.71,
-        "roe": 16.71,
-        "residual": -0.148,
+        "roe": 16.75,
+        "residual": -0.153,
         "is_undervalued": true
       },
       {
         "code": "316140",
         "name": "우리금융지주",
-        "pbr": 0.61,
-        "roe": 8.2,
-        "residual": -0.092,
+        "pbr": 0.62,
+        "roe": 8.32,
+        "residual": -0.085,
         "is_undervalued": true
       },
       {
         "code": "001510",
         "name": "SK증권",
         "pbr": 0.61,
-        "roe": 4.77,
-        "residual": -0.03,
+        "roe": 4.81,
+        "residual": -0.029,
         "is_undervalued": true
       },
       {
@@ -112,30 +112,30 @@
         "name": "하나금융지주",
         "pbr": 0.69,
         "roe": 8.52,
-        "residual": -0.018,
+        "residual": -0.019,
         "is_undervalued": true
       },
       {
         "code": "055550",
         "name": "신한지주",
         "pbr": 0.71,
-        "roe": 8.07,
-        "residual": 0.01,
+        "roe": 8.1,
+        "residual": 0.009,
         "is_undervalued": false
       },
       {
         "code": "039490",
         "name": "키움증권",
         "pbr": 0.98,
-        "roe": 17.47,
-        "residual": 0.108,
+        "roe": 17.44,
+        "residual": 0.104,
         "is_undervalued": false
       },
       {
         "code": "105560",
         "name": "KB금융",
         "pbr": 0.87,
-        "roe": 9.36,
+        "roe": 9.34,
         "residual": 0.146,
         "is_undervalued": false
       },
@@ -144,15 +144,15 @@
         "name": "삼성생명",
         "pbr": 0.79,
         "roe": 3.69,
-        "residual": 0.17,
+        "residual": 0.172,
         "is_undervalued": false
       },
       {
         "code": "006800",
         "name": "미래에셋증권",
         "pbr": 1.11,
-        "roe": 11.71,
-        "residual": 0.344,
+        "roe": 11.73,
+        "residual": 0.341,
         "is_undervalued": false
       },
       {
@@ -160,30 +160,30 @@
         "name": "삼성화재",
         "pbr": 1.21,
         "roe": 9.53,
-        "residual": 0.483,
+        "residual": 0.482,
         "is_undervalued": false
       }
     ]
   },
   "금융/지주": {
-    "slope": 0.0029822833138609586,
-    "intercept": 0.7158777724125547,
+    "slope": 0.0018329698800511089,
+    "intercept": 0.7278767438455268,
     "count": 5,
     "items": [
       {
         "code": "007330",
         "name": "푸른저축은행",
         "pbr": 0.37,
-        "roe": 6.19,
-        "residual": -0.364,
+        "roe": 6.18,
+        "residual": -0.369,
         "is_undervalued": true
       },
       {
         "code": "065690",
         "name": "파커스",
-        "pbr": 0.59,
-        "roe": 11.32,
-        "residual": -0.16,
+        "pbr": 0.58,
+        "roe": 11.46,
+        "residual": -0.169,
         "is_undervalued": true
       },
       {
@@ -197,40 +197,40 @@
       {
         "code": "041520",
         "name": "이엘씨",
-        "pbr": 1.02,
-        "roe": 4.76,
-        "residual": 0.29,
+        "pbr": 1.03,
+        "roe": 4.78,
+        "residual": 0.293,
         "is_undervalued": false
       },
       {
         "code": "297090",
         "name": "씨에스베어링",
-        "pbr": 1.1,
-        "roe": 11.11,
-        "residual": 0.351,
+        "pbr": 1.11,
+        "roe": 11.14,
+        "residual": 0.362,
         "is_undervalued": false
       }
     ]
   },
   "로봇/AI": {
-    "slope": -0.30605049116565053,
-    "intercept": 5.826300121853447,
+    "slope": -0.3094139476484223,
+    "intercept": 5.845673637449597,
     "count": 6,
     "items": [
       {
         "code": "063080",
         "name": "컴투스홀딩스",
         "pbr": 0.22,
-        "roe": 4.23,
-        "residual": -4.311,
+        "roe": 4.26,
+        "residual": -4.309,
         "is_undervalued": true
       },
       {
         "code": "001780",
         "name": "알루코",
-        "pbr": 0.38,
-        "roe": 4.79,
-        "residual": -3.98,
+        "pbr": 0.37,
+        "roe": 4.71,
+        "residual": -4.017,
         "is_undervalued": true
       },
       {
@@ -238,62 +238,62 @@
         "name": "TYM",
         "pbr": 0.69,
         "roe": 9.3,
-        "residual": -2.29,
+        "residual": -2.278,
         "is_undervalued": true
       },
       {
         "code": "065350",
         "name": "신성델타테크",
-        "pbr": 3.92,
+        "pbr": 3.86,
         "roe": 8.8,
-        "residual": 0.787,
+        "residual": 0.738,
         "is_undervalued": false
       },
       {
         "code": "017800",
         "name": "현대엘리베이터",
-        "pbr": 1.84,
-        "roe": 19.39,
-        "residual": 1.948,
+        "pbr": 1.83,
+        "roe": 19.32,
+        "residual": 1.963,
         "is_undervalued": false
       },
       {
         "code": "108490",
         "name": "로보티즈",
-        "pbr": 13.13,
+        "pbr": 13.2,
         "roe": 1.77,
-        "residual": 7.847,
+        "residual": 7.903,
         "is_undervalued": false
       }
     ]
   },
   "바이오": {
-    "slope": 0.17876048016803292,
-    "intercept": 1.4025042128295584,
+    "slope": 0.17817922998400712,
+    "intercept": 1.4168112806254076,
     "count": 11,
     "items": [
       {
         "code": "069620",
         "name": "대웅제약",
         "pbr": 1.14,
-        "roe": 19.55,
-        "residual": -3.758,
+        "roe": 19.52,
+        "residual": -3.755,
         "is_undervalued": true
       },
       {
         "code": "001060",
         "name": "JW중외제약",
-        "pbr": 1.66,
-        "roe": 16.57,
-        "residual": -2.704,
+        "pbr": 1.65,
+        "roe": 16.6,
+        "residual": -2.725,
         "is_undervalued": true
       },
       {
         "code": "185750",
         "name": "종근당",
-        "pbr": 0.84,
-        "roe": 7.72,
-        "residual": -1.943,
+        "pbr": 0.85,
+        "roe": 7.75,
+        "residual": -1.947,
         "is_undervalued": true
       },
       {
@@ -301,7 +301,7 @@
         "name": "휴젤",
         "pbr": 2.29,
         "roe": 14.84,
-        "residual": -1.766,
+        "residual": -1.771,
         "is_undervalued": true
       },
       {
@@ -309,31 +309,31 @@
         "name": "유한양행",
         "pbr": 2.41,
         "roe": 8.41,
-        "residual": -0.496,
+        "residual": -0.505,
         "is_undervalued": true
       },
       {
         "code": "237690",
         "name": "에스티팜",
-        "pbr": 2.95,
-        "roe": 9.44,
-        "residual": -0.139,
+        "pbr": 2.97,
+        "roe": 9.43,
+        "residual": -0.127,
         "is_undervalued": true
       },
       {
         "code": "068270",
         "name": "셀트리온",
-        "pbr": 2.97,
+        "pbr": 2.96,
         "roe": 5.93,
-        "residual": 0.508,
+        "residual": 0.486,
         "is_undervalued": false
       },
       {
         "code": "128940",
         "name": "한미약품",
         "pbr": 4.53,
-        "roe": 13.58,
-        "residual": 0.699,
+        "roe": 13.57,
+        "residual": 0.696,
         "is_undervalued": false
       },
       {
@@ -341,15 +341,15 @@
         "name": "SK바이오팜",
         "pbr": 8.46,
         "roe": 32.84,
-        "residual": 1.187,
+        "residual": 1.191,
         "is_undervalued": false
       },
       {
         "code": "214370",
         "name": "케어젠",
-        "pbr": 6.7,
+        "pbr": 6.76,
         "roe": 9.45,
-        "residual": 3.609,
+        "residual": 3.659,
         "is_undervalued": false
       },
       {
@@ -357,94 +357,94 @@
         "name": "삼성바이오로직스",
         "pbr": 9.16,
         "roe": 16.53,
-        "residual": 4.802,
+        "residual": 4.798,
         "is_undervalued": false
       }
     ]
   },
   "반도체": {
-    "slope": 0.11803264338486161,
-    "intercept": 3.3126244610568,
+    "slope": 0.1185134453080349,
+    "intercept": 3.3229073436541117,
     "count": 13,
     "items": [
       {
         "code": "000990",
         "name": "DB하이텍",
-        "pbr": 1.45,
-        "roe": 12.47,
-        "residual": -3.334,
+        "pbr": 1.46,
+        "roe": 12.5,
+        "residual": -3.344,
         "is_undervalued": true
       },
       {
         "code": "014620",
         "name": "성광벤드",
         "pbr": 1.1,
-        "roe": 6.27,
-        "residual": -2.953,
+        "roe": 6.24,
+        "residual": -2.963,
         "is_undervalued": true
       },
       {
         "code": "005290",
         "name": "동진쎄미켐",
-        "pbr": 1.55,
-        "roe": 9.15,
-        "residual": -2.843,
+        "pbr": 1.56,
+        "roe": 9.17,
+        "residual": -2.849,
         "is_undervalued": true
       },
       {
         "code": "005930",
         "name": "삼성전자",
-        "pbr": 2.8,
-        "roe": 10.3,
-        "residual": -1.729,
+        "pbr": 2.79,
+        "roe": 10.31,
+        "residual": -1.755,
         "is_undervalued": true
       },
       {
         "code": "000660",
         "name": "SK하이닉스",
-        "pbr": 6.59,
-        "roe": 36.15,
-        "residual": -0.989,
+        "pbr": 6.6,
+        "roe": 36.11,
+        "residual": -1.002,
         "is_undervalued": true
       },
       {
         "code": "240810",
         "name": "원익IPS",
-        "pbr": 3.42,
+        "pbr": 3.46,
         "roe": 8.66,
-        "residual": -0.915,
+        "residual": -0.889,
         "is_undervalued": true
       },
       {
         "code": "095340",
         "name": "ISC",
-        "pbr": 4.0,
-        "roe": 10.45,
-        "residual": -0.546,
+        "pbr": 4.08,
+        "roe": 10.47,
+        "residual": -0.484,
         "is_undervalued": true
       },
       {
         "code": "058470",
         "name": "리노공업",
-        "pbr": 5.35,
+        "pbr": 5.36,
         "roe": 20.8,
-        "residual": -0.418,
+        "residual": -0.428,
         "is_undervalued": true
       },
       {
         "code": "092870",
         "name": "엑시콘",
-        "pbr": 4.45,
+        "pbr": 4.47,
         "roe": 4.73,
-        "residual": 0.579,
+        "residual": 0.586,
         "is_undervalued": false
       },
       {
         "code": "039030",
         "name": "이오테크닉스",
-        "pbr": 5.2,
+        "pbr": 5.19,
         "roe": 8.39,
-        "residual": 0.897,
+        "residual": 0.873,
         "is_undervalued": false
       },
       {
@@ -452,15 +452,15 @@
         "name": "테크윙",
         "pbr": 5.03,
         "roe": 4.37,
-        "residual": 1.201,
+        "residual": 1.19,
         "is_undervalued": false
       },
       {
         "code": "403870",
         "name": "HPSP",
-        "pbr": 10.63,
-        "roe": 23.65,
-        "residual": 4.526,
+        "pbr": 10.68,
+        "roe": 23.64,
+        "residual": 4.555,
         "is_undervalued": false
       },
       {
@@ -468,22 +468,22 @@
         "name": "주성엔지니어링",
         "pbr": 10.55,
         "roe": 6.05,
-        "residual": 6.524,
+        "residual": 6.511,
         "is_undervalued": false
       }
     ]
   },
   "방산": {
-    "slope": 0.08008640938285036,
-    "intercept": 2.7608489276574706,
+    "slope": 0.08051719432118584,
+    "intercept": 2.7535107484959265,
     "count": 7,
     "items": [
       {
         "code": "078340",
         "name": "컴투스",
         "pbr": 0.32,
-        "roe": 3.71,
-        "residual": -2.738,
+        "roe": 3.68,
+        "residual": -2.73,
         "is_undervalued": true
       },
       {
@@ -491,54 +491,54 @@
         "name": "현대로템",
         "pbr": 2.51,
         "roe": 24.98,
-        "residual": -2.251,
+        "residual": -2.254,
         "is_undervalued": true
       },
       {
         "code": "272210",
         "name": "한화시스템",
-        "pbr": 2.71,
+        "pbr": 2.7,
         "roe": 4.97,
-        "residual": -0.449,
+        "residual": -0.454,
         "is_undervalued": true
       },
       {
         "code": "012450",
         "name": "한화에어로스페이스",
-        "pbr": 3.89,
-        "roe": 15.16,
-        "residual": -0.085,
+        "pbr": 3.9,
+        "roe": 15.14,
+        "residual": -0.073,
         "is_undervalued": true
       },
       {
         "code": "099320",
         "name": "쎄트렉아이",
-        "pbr": 4.3,
+        "pbr": 4.29,
         "roe": 6.14,
-        "residual": 1.047,
+        "residual": 1.042,
         "is_undervalued": false
       },
       {
         "code": "047810",
         "name": "한국항공우주",
         "pbr": 5.67,
-        "roe": 10.15,
-        "residual": 2.096,
+        "roe": 10.16,
+        "residual": 2.098,
         "is_undervalued": false
       },
       {
         "code": "079550",
         "name": "LIG디펜스앤에어로스페이스",
-        "pbr": 6.56,
+        "pbr": 6.55,
         "roe": 17.72,
-        "residual": 2.38,
+        "residual": 2.37,
         "is_undervalued": false
       }
     ]
   },
   "자동차": {
-    "slope": 0.03735297147706902,
-    "intercept": 0.334388691863385,
+    "slope": 0.036329559371563055,
+    "intercept": 0.33699237308162444,
     "count": 12,
     "items": [
       {
@@ -546,15 +546,15 @@
         "name": "넥센타이어",
         "pbr": 0.27,
         "roe": 7.26,
-        "residual": -0.335,
+        "residual": -0.331,
         "is_undervalued": true
       },
       {
         "code": "010690",
         "name": "화신",
         "pbr": 0.44,
-        "roe": 11.61,
-        "residual": -0.328,
+        "roe": 11.64,
+        "residual": -0.32,
         "is_undervalued": true
       },
       {
@@ -562,14 +562,14 @@
         "name": "금호타이어",
         "pbr": 0.74,
         "roe": 17.09,
-        "residual": -0.233,
+        "residual": -0.218,
         "is_undervalued": true
       },
       {
         "code": "003620",
         "name": "KG모빌리티",
         "pbr": 0.29,
-        "roe": 3.12,
+        "roe": 3.13,
         "residual": -0.161,
         "is_undervalued": true
       },
@@ -577,8 +577,8 @@
         "code": "000270",
         "name": "기아",
         "pbr": 0.69,
-        "roe": 12.34,
-        "residual": -0.105,
+        "roe": 12.28,
+        "residual": -0.093,
         "is_undervalued": true
       },
       {
@@ -593,7 +593,7 @@
         "code": "011210",
         "name": "현대위아",
         "pbr": 0.4,
-        "roe": 2.74,
+        "roe": 2.75,
         "residual": -0.037,
         "is_undervalued": true
       },
@@ -601,16 +601,16 @@
         "code": "161390",
         "name": "한국타이어앤테크놀로지",
         "pbr": 0.66,
-        "roe": 9.07,
-        "residual": -0.013,
+        "roe": 9.04,
+        "residual": -0.005,
         "is_undervalued": true
       },
       {
         "code": "005380",
         "name": "현대차",
         "pbr": 0.71,
-        "roe": 8.21,
-        "residual": 0.069,
+        "roe": 8.24,
+        "residual": 0.074,
         "is_undervalued": false
       },
       {
@@ -618,30 +618,30 @@
         "name": "현대모비스",
         "pbr": 0.82,
         "roe": 7.43,
-        "residual": 0.208,
+        "residual": 0.213,
         "is_undervalued": false
       },
       {
         "code": "204320",
         "name": "HL만도",
-        "pbr": 0.8,
-        "roe": 3.69,
-        "residual": 0.328,
+        "pbr": 0.79,
+        "roe": 3.67,
+        "residual": 0.32,
         "is_undervalued": false
       },
       {
         "code": "009320",
         "name": "아진전자부품",
-        "pbr": 1.52,
+        "pbr": 1.46,
         "roe": 13.04,
-        "residual": 0.699,
+        "residual": 0.649,
         "is_undervalued": false
       }
     ]
   },
   "전력/인프라": {
-    "slope": 0.02576685976330515,
-    "intercept": 2.5073904653288075,
+    "slope": 0.026175446029396494,
+    "intercept": 2.501839055086636,
     "count": 12,
     "items": [
       {
@@ -649,15 +649,15 @@
         "name": "한국전력",
         "pbr": 0.36,
         "roe": 17.56,
-        "residual": -2.6,
+        "residual": -2.602,
         "is_undervalued": true
       },
       {
         "code": "004090",
         "name": "한국석유",
         "pbr": 0.58,
-        "roe": 2.55,
-        "residual": -1.993,
+        "roe": 2.56,
+        "residual": -1.989,
         "is_undervalued": true
       },
       {
@@ -671,9 +671,9 @@
       {
         "code": "002990",
         "name": "금호건설",
-        "pbr": 1.5,
+        "pbr": 1.51,
         "roe": 25.77,
-        "residual": -1.671,
+        "residual": -1.666,
         "is_undervalued": true
       },
       {
@@ -681,39 +681,39 @@
         "name": "한전KPS",
         "pbr": 1.25,
         "roe": 9.22,
-        "residual": -1.495,
+        "residual": -1.493,
         "is_undervalued": true
       },
       {
         "code": "006260",
         "name": "LS",
-        "pbr": 1.26,
-        "roe": 5.51,
-        "residual": -1.389,
+        "pbr": 1.25,
+        "roe": 5.49,
+        "residual": -1.396,
         "is_undervalued": true
       },
       {
         "code": "017670",
         "name": "SK텔레콤",
-        "pbr": 1.22,
+        "pbr": 1.23,
         "roe": 3.03,
-        "residual": -1.365,
+        "residual": -1.351,
         "is_undervalued": true
       },
       {
         "code": "001440",
         "name": "대한전선",
-        "pbr": 2.37,
-        "roe": 5.26,
-        "residual": -0.273,
+        "pbr": 2.35,
+        "roe": 5.24,
+        "residual": -0.289,
         "is_undervalued": true
       },
       {
         "code": "130660",
         "name": "한전산업",
         "pbr": 3.15,
-        "roe": 3.94,
-        "residual": 0.541,
+        "roe": 3.95,
+        "residual": 0.545,
         "is_undervalued": false
       },
       {
@@ -721,38 +721,38 @@
         "name": "두산에너빌리티",
         "pbr": 4.38,
         "roe": 1.08,
-        "residual": 1.845,
+        "residual": 1.85,
         "is_undervalued": false
       },
       {
         "code": "052690",
         "name": "한전기술",
-        "pbr": 4.87,
-        "roe": 13.65,
-        "residual": 2.011,
+        "pbr": 4.9,
+        "roe": 13.66,
+        "residual": 2.041,
         "is_undervalued": false
       },
       {
         "code": "010120",
         "name": "LS ELECTRIC",
-        "pbr": 11.05,
+        "pbr": 11.01,
         "roe": 13.86,
-        "residual": 8.185,
+        "residual": 8.145,
         "is_undervalued": false
       }
     ]
   },
   "조선": {
-    "slope": 0.0960749911261904,
-    "intercept": 0.5429808192653875,
+    "slope": 0.09627670910273126,
+    "intercept": 0.53839664791317,
     "count": 10,
     "items": [
       {
         "code": "071970",
         "name": "HD현대마린엔진",
-        "pbr": 2.59,
-        "roe": 33.81,
-        "residual": -1.201,
+        "pbr": 2.58,
+        "roe": 33.73,
+        "residual": -1.205,
         "is_undervalued": true
       },
       {
@@ -760,15 +760,15 @@
         "name": "HD한국조선해양",
         "pbr": 1.42,
         "roe": 16.3,
-        "residual": -0.689,
+        "residual": -0.688,
         "is_undervalued": true
       },
       {
         "code": "004830",
         "name": "덕성",
-        "pbr": 0.68,
-        "roe": 5.67,
-        "residual": -0.408,
+        "pbr": 0.67,
+        "roe": 5.63,
+        "residual": -0.41,
         "is_undervalued": true
       },
       {
@@ -776,15 +776,15 @@
         "name": "SK오션플랜트",
         "pbr": 0.74,
         "roe": 4.8,
-        "residual": -0.264,
+        "residual": -0.26,
         "is_undervalued": true
       },
       {
         "code": "028100",
         "name": "동아지질",
-        "pbr": 1.06,
-        "roe": 7.86,
-        "residual": -0.238,
+        "pbr": 1.05,
+        "roe": 7.81,
+        "residual": -0.24,
         "is_undervalued": true
       },
       {
@@ -792,15 +792,15 @@
         "name": "일성아이에스",
         "pbr": 0.4,
         "roe": 0.31,
-        "residual": -0.173,
+        "residual": -0.168,
         "is_undervalued": true
       },
       {
         "code": "042660",
         "name": "한화오션",
-        "pbr": 2.49,
-        "roe": 19.87,
-        "residual": 0.038,
+        "pbr": 2.5,
+        "roe": 19.92,
+        "residual": 0.044,
         "is_undervalued": false
       },
       {
@@ -808,7 +808,7 @@
         "name": "한화엔진",
         "pbr": 4.33,
         "roe": 31.08,
-        "residual": 0.801,
+        "residual": 0.799,
         "is_undervalued": false
       },
       {
@@ -816,78 +816,78 @@
         "name": "HD현대중공업",
         "pbr": 3.05,
         "roe": 17.64,
-        "residual": 0.812,
+        "residual": 0.813,
         "is_undervalued": false
       },
       {
         "code": "010140",
         "name": "삼성중공업",
-        "pbr": 3.13,
-        "roe": 13.15,
-        "residual": 1.324,
+        "pbr": 3.12,
+        "roe": 13.14,
+        "residual": 1.316,
         "is_undervalued": false
       }
     ]
   },
   "플랫폼/AI": {
-    "slope": 0.44868479993907384,
-    "intercept": -1.441995757334879,
+    "slope": 0.46718126924833453,
+    "intercept": -1.5455985685646774,
     "count": 11,
     "items": [
       {
         "code": "030200",
         "name": "KT",
         "pbr": 0.65,
-        "roe": 9.77,
-        "residual": -2.294,
+        "roe": 9.75,
+        "residual": -2.357,
         "is_undervalued": true
       },
       {
         "code": "036570",
         "name": "NC",
         "pbr": 1.06,
-        "roe": 10.3,
-        "residual": -2.12,
+        "roe": 10.28,
+        "residual": -2.198,
         "is_undervalued": true
       },
       {
         "code": "214430",
         "name": "아이쓰리시스템",
-        "pbr": 3.0,
+        "pbr": 3.03,
         "roe": 13.91,
-        "residual": -1.798,
+        "residual": -1.921,
         "is_undervalued": true
       },
       {
         "code": "035420",
         "name": "NAVER",
         "pbr": 0.84,
-        "roe": 7.05,
-        "residual": -0.883,
+        "roe": 7.07,
+        "residual": -0.918,
         "is_undervalued": true
       },
       {
         "code": "078890",
         "name": "가온그룹",
         "pbr": 0.51,
-        "roe": 5.57,
-        "residual": -0.549,
+        "roe": 5.5,
+        "residual": -0.512,
         "is_undervalued": true
       },
       {
         "code": "034730",
         "name": "SK",
         "pbr": 1.11,
-        "roe": 6.35,
-        "residual": -0.297,
+        "roe": 6.32,
+        "residual": -0.299,
         "is_undervalued": true
       },
       {
         "code": "018260",
         "name": "삼성에스디에스",
-        "pbr": 2.38,
+        "pbr": 2.37,
         "roe": 7.67,
-        "residual": 0.378,
+        "residual": 0.334,
         "is_undervalued": false
       },
       {
@@ -895,31 +895,31 @@
         "name": "카카오",
         "pbr": 1.2,
         "roe": 4.36,
-        "residual": 0.688,
+        "residual": 0.707,
         "is_undervalued": false
       },
       {
         "code": "094360",
         "name": "칩스앤미디어",
-        "pbr": 2.76,
+        "pbr": 2.77,
         "roe": 7.06,
-        "residual": 1.032,
+        "residual": 1.015,
         "is_undervalued": false
       },
       {
         "code": "060570",
         "name": "드림어스컴퍼니",
         "pbr": 0.43,
-        "roe": 1.74,
-        "residual": 1.089,
+        "roe": 1.75,
+        "residual": 1.16,
         "is_undervalued": false
       },
       {
         "code": "053800",
         "name": "안랩",
-        "pbr": 9.48,
-        "roe": 13.75,
-        "residual": 4.753,
+        "pbr": 9.87,
+        "roe": 13.76,
+        "residual": 4.989,
         "is_undervalued": false
       }
     ]
