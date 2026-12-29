@@ -2,30 +2,39 @@
   "global": [
     {
       "source": "@IDEA_MEMO",
+      "date": "2026-12-29 08:50",
+      "text": "3주 연속 단축됐던 DRAM 리드타임이 14주로 유지됐다. 이제 관심은 2027년 1분기 가격 동향을 가늠할 초기 신호로 옮겨가고 있다.  이번 주 7개 부품의 공급 상황과 리드타임은 모두 변동이 없다....",
+      "link": "https://t.me/IDEA_MEMO/29504",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-29 08:38",
+      "text": "**메모리 가격 급등의 이면에 드리운 우려… 한국 IT 기업에서 잇따른 부품 도난 사건 - DIGITIMES**  인공지능(AI) 수요가 글로벌 메모리 가격을 끌어올리면서 기업들의 구매 비용 부담이 가중되는 동시에 기업 자산 관리와 공장 보안 문제까지 불거지고 있다. ...",
+      "link": "https://t.me/IDEA_MEMO/29503",
+      "keywords": [
+        "수요"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
+      "date": "2026-12-29 06:59",
+      "text": "**TSMC가 2027년 첨단 공정의 파운드리 가격을 5~10% 인상하기로 최종 확정**한 것으로 알려졌다.  업계 소식통에 따르면 AI 및 고성능 컴퓨팅(HPC) 수요가 워낙 강력해 A16 공정을 포함한 **TSMC의 2나노 계열 공정은 심각한 공급 부족에 직면해 있...",
+      "link": "https://t.me/IDEA_MEMO/29497",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@IDEA_MEMO",
       "date": "2026-12-28 14:07",
       "text": "*OPENAI REV GROWTH SLOWED, BEHIND ITS OWN 4Q TARGETS: FT  https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a...",
       "link": "https://t.me/IDEA_MEMO/29486",
       "keywords": [
         "OP"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-28 06:20",
-      "text": "TRUMP SAYS CUBA IS BUILDING DRONES AND MISSILES, DECLINES TO DISCUSS POSSIBLE MILITARY ACTION AND SAYS THE US HAS AN OPPORTUNITY TO \"FREE CUBA\". [...]...",
-      "link": "https://t.me/IDEA_MEMO/29477",
-      "keywords": [
-        "OP"
-      ]
-    },
-    {
-      "source": "@IDEA_MEMO",
-      "date": "2026-12-26 19:33",
-      "text": "**>>메모리 업황 경고 : BNP Paribas: NAND 가격 약세 확산, 향후 46개 분기 최대 6070% 하락 가능성… Micron·SanDisk 추가 하락 위험**  •BNP Paribas는 NAND 가격이 2027년 1분기부터 하락 사이클에 진입할 수 있으며...",
-      "link": "https://t.me/IDEA_MEMO/29470",
-      "keywords": [
-        "수요",
-        "사이클"
       ]
     },
     {
@@ -280,6 +289,27 @@
     },
     {
       "source": "@MSTARYUN",
+      "date": "2026-12-29 14:51",
+      "text": "**[한투증권 남채민] SK하이닉스, 청주 HBM 후공정 추가 증설. HBM4E 8단 조기 양산 대응**  - SK하이닉스는 12월 23일 청주 P&T3에서 2027년 1차 HBM 투자 장비 설치 관련 공사에 착수. 준공 예정일은 2027년 6월 30일  - 12월 1...",
+      "link": "https://t.me/MSTARYUN/11447",
+      "keywords": [
+        "수요",
+        "공급",
+        "YoY"
+      ]
+    },
+    {
+      "source": "@MSTARYUN",
+      "date": "2026-12-29 14:49",
+      "text": "**태양광 감축, 찐입니다  중국 정부 내년 공급과잉 축소 천명**  중국 정부가 콕 집어서 태양광 공급과잉 축소에 너섭니다.   공업정보화부는 27일 홈페이지를 통해 \"무질서하고 비이성적인 경쟁을 종합적으로 바로 잡고, 태양광·리튬배터리 등의 생산능력 조정을 잘해야 ...",
+      "link": "https://t.me/MSTARYUN/11446",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@MSTARYUN",
       "date": "2026-12-25 14:09",
       "text": "**[미국의 군함 수요에 튀르키예 조선소들이 주목받는 이유]** • 튀르키예 국방부(MSB)는 24일(현지시간) 야샤르 귈레르 장관의 워싱턴 방문을 계기로 미국 필요 군함의 튀르키예 조선소 건조 방안이 논의됐다고 발표 • 관련 절차는 양국 국방부 간에 진행될 예정이며,...",
       "link": "https://t.me/MSTARYUN/11440",
@@ -335,11 +365,12 @@
       ]
     },
     {
-      "source": "@MSTARYUN",
-      "date": "2026-12-22 07:12",
-      "text": "속보: 미국 하원이 AI 칩 수출통제 패키지 법안을 331 대 0, 만장일치로 통과시켰다.  상원이 일요일 새벽 먼저 가결한 데 이어 하원도 월요일 승인하면서, 법안은 트럼프 대통령의 서명만 남겨두게 됐다.  패키지는 3개 법안으로 구성된다. AI OVERWATCH A...",
-      "link": "https://t.me/MSTARYUN/11415",
+      "source": "@DAISHINSTRATEGY",
+      "date": "2026-12-29 07:31",
+      "text": "안녕하세요, 대신증권 FICC리서치부에서 전략/시황을 담당하고 있는 이경민입니다. [12월 29일 주요국 이슈] 보내드립니다.  # 미국 도널드 트럼프 미 대통령, 대중 반도체 수출통제법에 서명하지 않되 거부권도 행사하지 않아 1월 1일 자동 발효. 트럼프 대통령은 트...",
+      "link": "https://t.me/DAISHINSTRATEGY/6519",
       "keywords": [
+        "수요",
         "공급"
       ]
     },
@@ -543,6 +574,26 @@
     },
     {
       "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-29 12:01",
+      "text": "**[컨콜노트] 저스템, 내년에도 고객사 증설로 인해 좋은 실적 기대**  ✅ 반도체 다운사이클을 겪고 2025년부터 실적 개선을 시작했음  ✅ 당사 제품은 수율 개선 제품으로 IDM 3사에 모두 공급하고 있음  ✅ 고객사의 팹 증설로 인해 내년에도 높은 수요를 기대함...",
+      "link": "https://t.me/IRNOTE_YSTREET/5978",
+      "keywords": [
+        "수요",
+        "공급",
+        "사이클"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
+      "date": "2026-12-29 08:40",
+      "text": "**[모닝브리프] 26.12.29.(화) 뉴스 TOP10 - 현대제철, HMM, 기아, 씨앤씨인터내셔널 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261229083826933hl)...",
+      "link": "https://t.me/IRNOTE_YSTREET/5976",
+      "keywords": [
+        "OP"
+      ]
+    },
+    {
+      "source": "@IRNOTE_YSTREET",
       "date": "2026-12-28 16:59",
       "text": "**[마감브리프] 26.12.28.(월) 뉴스 TOP10 - 현대로템, 포스코인터내셔널, SK하이닉스, 삼성바이오로직스 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261228165...",
       "link": "https://t.me/IRNOTE_YSTREET/5975",
@@ -663,15 +714,6 @@
       ]
     },
     {
-      "source": "@IRNOTE_YSTREET",
-      "date": "2026-12-23 14:00",
-      "text": "**[컨콜노트] 필옵틱스, 매출 개선 하기 위해 여러 노력중**  ✅ 디스플레이 사업에서 타 산업으로 확장 중임  ✅ 2차전지에서 ESS 등으로 대응하기 위해 준비 중임  ✅ 유리기판은 아직 초기이나 내년에도 수주 기회는 있을 것임  👉 [전문보기](https://co...",
-      "link": "https://t.me/IRNOTE_YSTREET/5949",
-      "keywords": [
-        "수주"
-      ]
-    },
-    {
       "source": "@YAZA_STOCK",
       "date": "2026-12-28 11:40",
       "text": "이비덴 \"주문 2035년까지 꽉 차\"…증설 못 따라가 대만 기판업체로 주문 넘쳐  기사 내용 - 이비덴의 기판 주문이 2035년까지 찬 것으로 전해짐. 2조엔을 들여 증설하지만 새 설비는 2030회계연도부터 차례로 가동. - 계획 중인 생산능력까지 거의 다 팔려 고객사...",
@@ -722,6 +764,15 @@
     },
     {
       "source": "@DH_FINANCE",
+      "date": "2026-12-29 07:45",
+      "text": "보험: 저량과 유량을 둘 다 봐야 https://buly.kr/8pjbM9x  ● 해약환급금준비금 완화: 대부분 배당가능이익 발생 전망 - 금융당국, 해약준비금 완화 방안을 발표. 보도자료에 따르면 음(-)의 부채 효과(전 업종)를 제거하고 변액보험(생보업종)에 해약준...",
+      "link": "https://t.me/DH_FINANCE/4251",
+      "keywords": [
+        "상향"
+      ]
+    },
+    {
+      "source": "@DH_FINANCE",
       "date": "2026-12-18 14:54",
       "text": "은행 10월 연체율: 당분간 신규 연체 규모를 관심 있게 볼 필요 (URL: https://buly.kr/58VcsNI)  ● '26년 10월말 연체율 0.65%(+7bp YoY)로 상승 - 법인 중기 1.02% (+9bp YoY) - 자영업자 0.82% (+10bp ...",
       "link": "https://t.me/DH_FINANCE/4241",
@@ -754,6 +805,94 @@
       "link": "https://t.me/DH_FINANCE/4223",
       "keywords": [
         "상향"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 08:02",
+      "text": "[신한투자증권 방위산업 이동헌, 이지한]  방위산업 - 쿠바 아바나 타격, 지정학 리스크 재부각  ▶️ 신한생각: 미 당국 발표 기준, 드론·미사일 시설 겨냥 - 12월 28일 트럼프 대통령은 미 남부사령부가 쿠바의 공격용 드론·미사일 프로그램 제거를 위해 정밀 타격을...",
+      "link": "https://t.me/SHINHANRESEARCH/54187",
+      "keywords": [
+        "공급",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:55",
+      "text": "**『삼성E&A: 선순환의 시작』 신한 건설/리츠/부동산 김선미 ☎️ ****02-3772-1514**  **▶️ 신한생각: 남아있는 호재, 긍정적 시각 유지** : 3Q 실적 이후 주가 25.1% 상승, 업종 큰 폭 아웃퍼폼. 관계사 수주 기대감은 상당부분 기반영됐으...",
+      "link": "https://t.me/SHINHANRESEARCH/54185",
+      "keywords": [
+        "상향",
+        "수요",
+        "OP",
+        "TP",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:44",
+      "text": "[신한투자증권 정유/화학/2차전지 이진명]  * 화학(비중확대); 올랐지만, 아직 싸다  신한생각: 이유 있는 상승, 여전한 저평가 - 12월 8일 보고서 발간 이후 순수화학 4사 주가는 코스피를 18%p 상회. 4분기 실적 부진하겠으나 주가는 스프레드에 먼저 반응하는...",
+      "link": "https://t.me/SHINHANRESEARCH/54184",
+      "keywords": [
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:36",
+      "text": "신한 해외주식 데일리(12/29)  \"기술주 약세와 미국의 쿠바 공습으로 지수 일제히 하락\"  ▶️ 특징주  [크리티컬메탈스(+19.4%), USA레어어스(+13.1%)] 중국이 희토류 수출 전면 금지를 검토하고 있다고 보도  [카델라(+4.1%)] 유럽 해상풍력 기초...",
+      "link": "https://t.me/SHINHANRESEARCH/54182",
+      "keywords": [
+        "수요",
+        "공급",
+        "TP",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:34",
+      "text": "[신한투자증권 IT팀 김형태, 박현우, 김예성, 김시찬]  12/29(화) 🕗Daily IT 예습하기  ✅ 반도체/장비  ▶️ ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다 (디일렉) https://alie.kr/9iJOFmI  ▶️ ...",
+      "link": "https://t.me/SHINHANRESEARCH/54181",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:34",
+      "text": "**『포스코인터내셔널(047050.KS) - Andaman: 인니에서 찾은 신성장동력』** 기업분석부 한승훈 ☎️02-3772-2647  **▶️ 신한생각: LNG 포트폴리오 경쟁력 강화 기대** - 미국에 이어 인도네시아 가스전 인수로 중장기 이익 성장 기반 강화 -...",
+      "link": "https://t.me/SHINHANRESEARCH/54180",
+      "keywords": [
+        "수요",
+        "공급"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:06",
+      "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261229) ::  **▶️ 보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매...",
+      "link": "https://t.me/SHINHANRESEARCH/54179",
+      "keywords": [
+        "상향",
+        "수요",
+        "공급",
+        "수주"
+      ]
+    },
+    {
+      "source": "@SHINHANRESEARCH",
+      "date": "2026-12-29 07:06",
+      "text": "**신한 철강금속/자동차 박광래**  !! 신한 철강금속/자동차 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 철강금속 뉴스 (261229) ::  **▶️ [단독] 배터리 불황, 고용시장까지 번지나…포스코 리튬 자회사, 진행 중인 ...",
+      "link": "https://t.me/SHINHANRESEARCH/54178",
+      "keywords": [
+        "수요",
+        "공급",
+        "YoY",
+        "수주"
       ]
     },
     {
@@ -858,111 +997,33 @@
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 16:31",
-      "text": "Weekly Guide Book(2026/12/24); 긴축 경계와 통상 안도의 교차 투자전략부 ☎️ 02-3772-1946  [자산배분] 긴축 경계와 통상 안도의 교차 [경제/금융시장] 미국 심리 위축에도 견조한 실물 수요 [경제_외환시장] 강 달러에도 원/달러 반락...",
-      "link": "https://t.me/SHINHANRESEARCH/54162",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-29 13:25",
+      "text": "**<쿠바 공습의 목적>** 자료 링크: https://han.gl/108hp   **트럼프의 쿠바 공격은 중남미 내 영향력 확대 전략의 일환. 레임덕 이미지 탈피, 쿠바계 미국인들의 지지를 다지기 위한 목적도 있음** 이번 쿠바 공격은 중남미 내 미국의 영향력을 확대...",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8158",
       "keywords": [
-        "수요"
+        "공급"
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 16:13",
-      "text": "**◆ 자동차/철강금속 Weekly (2026.12.18)** → http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355668  **◆ Top Gainers (WoW %)** - 자동차/타이어/부품:...",
-      "link": "https://t.me/SHINHANRESEARCH/54161",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-29 10:50",
+      "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8157",
       "keywords": [
-        "수요",
         "공급",
-        "YoY",
         "밸류체인"
       ]
     },
     {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 15:57",
-      "text": "국내 주식 마감 시황 - 12월 24일  『조용히 맞이하는 연말』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,246.43 (+0.44%), 코스닥 737.23 (-0.45%)  삼성전자 호조에도 KOSPI 강보합  금일 KOSPI, KOSDAQ은 각각 +...",
-      "link": "https://t.me/SHINHANRESEARCH/54160",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 10:42",
-      "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-      "link": "https://t.me/SHINHANRESEARCH/54159",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 08:20",
-      "text": "★ Daily Market Digest - 2026년 12월 24일 투자전략부 김기백 ☎️?02-3772-2649  ▶️ Daily Review Summary  - 미국 시장은 PCE 충격 제한과 美中 무역 휴전 연장 속 반도체 중심 매수세 유입. S&P500 +0.8...",
-      "link": "https://t.me/SHINHANRESEARCH/54157",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 08:17",
-      "text": "<신한생각> ★ Daily 신한 생각 12월 24일 신한투자증권 리서치본부  ▶️Top down 신흥국 주식전략; 중국발 반도체 노이즈의 이면 [신승웅] 해외 채권전략; 2027년 상반기 유럽 기간 프리미엄 점검 [고다영] 국내크레딧; 미래대응기금 수요 추정. 더 강해...",
-      "link": "https://t.me/SHINHANRESEARCH/54156",
-      "keywords": [
-        "수요",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 08:11",
-      "text": "**『HEM파마 (376270.KQ) - 해외 진출과 신사업으로 넓어진 성장판』** **기업분석부 윤석현 ☎ ****02-3772-3735**  **▶ 신한생각: 내년 상반기 확인 필요한 매출 다변화의 결실** 3Q26 일본 My LAB과 신제품 NP로 분기 매출 10...",
-      "link": "https://t.me/SHINHANRESEARCH/54155",
-      "keywords": [
-        "공급",
-        "QoQ",
-        "YoY",
-        "수주"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 07:58",
-      "text": "『국내크레딧; 미래대응기금 수요 추정. 더 강해질 연초 효과』 신용분석 김상인 ☎️02-3772-2636  - 채권 61.9%, 목표수익률 4.2%. 국내채권 절반 수준 크레딧 투자될 가능성 - 연말 단기, 내년 장기로 흘러갈 자금. 연초 효과 강하고 길게 지속  ※ ...",
-      "link": "https://t.me/SHINHANRESEARCH/54150",
-      "keywords": [
-        "수요"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 07:58",
-      "text": "**『현대모비스(012330.KS) - 모비스의 새로운 Saga를 기다리며』** **기업분석부 박광래**  **▶️신한생각: 제조 정상화, 고부가가치 사업 확대, 주주환원을 동시에 진행 중** - 2027년 사업 재편 성과가 가시화되고 2028년부터 SDV·로보틱스가 ...",
-      "link": "https://t.me/SHINHANRESEARCH/54149",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 07:50",
-      "text": "**『LX 인터내셔널(001120.KS) - 아쉬운 실적을 달래줄 배당』** 기업분석부 한승훈 ☎️02-3772-2647  **▶️ 신한생각: 실적 눈높이는 낮아져도 배당 매력은 여전** - 석탄 가격과 해상운임 강세에도 4분기 실적은 기대를 밑돌 전망 - 연간 이익 ...",
-      "link": "https://t.me/SHINHANRESEARCH/54147",
-      "keywords": [
-        "YoY"
-      ]
-    },
-    {
-      "source": "@SHINHANRESEARCH",
-      "date": "2026-12-24 07:37",
-      "text": "신한 해외주식 데일리(12/24)  \"트럼프 대통령이 대중국 반도체 규제 서명 유보하면서 기술주 반등\"  ▶️ 특징주 [필라델피아 반도체지수(+1.8%)] 트럼프 대통령이 대중국 반도체 수출통제 법안 서명 여부를 결정하지 않은 가운데 첨단 반도체를 제외한 여타 반도체 ...",
-      "link": "https://t.me/SHINHANRESEARCH/54146",
+      "source": "@GLOBALMKTINSIGHT",
+      "date": "2026-12-29 07:42",
+      "text": "글로벌 마켓 브리핑(12월 29일) ▶산타 앞길 막은 반도체쿠〮바오〮픈AI  *Key Indices 1. 미국증시 주요지수 -다우존스 산업평균: 50,481.92/ -0.11% - S&P500: 7,418.97/ -0.16% - 나스닥 종합: 25,090.63/ -0....",
+      "link": "https://t.me/GLOBALMKTINSIGHT/8156",
       "keywords": [
         "상향",
         "수요",
-        "사이클"
+        "공급"
       ]
     },
     {
@@ -1130,48 +1191,6 @@
       ]
     },
     {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-17 17:48",
-      "text": "한국&중국 마켓 클로징(12월 17일)  다시 돌아온 AI 트레이드  # 국내 마감 ▶️ Summary · 코스피 5,153.66(+2.26%), 코스닥 743.46(+1.49%) · 미국 반도체주 급등에 코스피·코스닥 동반 상승. 외국인은 코스피 10거래일 연속 순매...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8128",
-      "keywords": [
-        "공급",
-        "OP",
-        "밸류체인"
-      ]
-    },
-    {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-17 10:00",
-      "text": "마켓 뷰 (12월 17일) ▶️ Summary: 반도체, Up - 코스피 5,131.60(+91.91p, +1.82%), 코스닥 738.85(+6.33p, +0.86%) - 코스피 3%대 급등 출발 후 오름폭 축소..외국인 제한적 매도세  · 현대해상: 금융당국의 해약...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8127",
-      "keywords": [
-        "수요",
-        "OP",
-        "YoY"
-      ]
-    },
-    {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-17 08:59",
-      "text": "**월스파 뉴스(12/17)  OpenAI, 추가 신용한도 확보 난항..일부 은행 대출 확대에 부정적** Reuters에 따르면 OpenAI는 IPO를 앞두고 기존 약 52억달러 규모의 회전신용한도(Revolving Credit Facility) 확대를 추진하고 있으나...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8126",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
-      "source": "@GLOBALMKTINSIGHT",
-      "date": "2026-12-17 07:30",
-      "text": "글로벌 마켓 브리핑(12월 17일) ▶달러, 금리, 유가 상승에도..나스닥 1.5%↑  *Key Indices 1. 미국증시 주요지수 -다우존스 산업평균: 47,916.42/ +0.43% - S&P500: 6,974.08/ +1.17% - 나스닥 종합: 23,448.4...",
-      "link": "https://t.me/GLOBALMKTINSIGHT/8125",
-      "keywords": [
-        "수요",
-        "공급"
-      ]
-    },
-    {
       "source": "@JOORINI34",
       "date": "2026-12-24 09:14",
       "text": "**블룸버그) 미국, 일부 전력망 부품 수입 금지 규정 추진**  **미국 에너지부(DOE)는 트럼프 대통령의 긴급 행정명령을 이행하기 위해 외국산 변압기 및 기타 핵심 전력망 부품의 수입을 일부 금지하는 규정을 제안했습니다.**  미국의 **무기 금수조치 또는 제재 ...",
@@ -1255,6 +1274,15 @@
       "link": "https://t.me/JOORINI34/9380",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@EASOBI",
+      "date": "2026-12-29 13:01",
+      "text": "📊 **영업이익 컨센서스 급변** — 2026Q3 (서프 1·쇼크 0) 🚀 **서진시스템**(178320) 524억 → 590억 (+12.6% · 2026Q4 · 컨센 3곳)  __직전 스냅샷(2026-12-28 19:10) 대비 이번 분기 영업이익 컨센 평균 변화__...",
+      "link": "https://t.me/EASOBI/17638",
+      "keywords": [
+        "쇼크"
       ]
     },
     {
@@ -1566,15 +1594,6 @@
       ]
     },
     {
-      "source": "@SKSRESEARCH",
-      "date": "2026-12-15 08:04",
-      "text": "**SK증권 아침에 슥_2026.12.15**  **미국 - AI 규제 논의와 옵션 수급에 기술주 중심 하락 **ㆍ G20 AI 규제 논의와 연준 인사 매파 발언에 S&P500 7,000선 하회, 엔비디아·금융주 약세 ** ** **유럽 - 광산·방산주 약세 속 혼조 ...",
-      "link": "https://t.me/SKSRESEARCH/9596",
-      "keywords": [
-        "수요"
-      ]
-    },
-    {
       "source": "@SURVIVAL_DOPB",
       "date": "2026-12-28 09:01",
       "text": "**2027년 월가의 전망 격차는 금융위기 이후 역대급 수준 ** * Deutsche Bank · Binky Chadha 9,000pt => +21.12%  * Stifel · Barry Bannister 7,000pt => -5.80%  핵심 쟁점은 크게 세 가지임....",
@@ -1637,6 +1656,16 @@
       "link": "https://t.me/SURVIVAL_DOPB/13992",
       "keywords": [
         "수요"
+      ]
+    },
+    {
+      "source": "@HEDGECAT0301",
+      "date": "2026-12-29 07:45",
+      "text": "[12/29, 장 시작 전 생각: 복원모드와 파생모드, 키움 한지영]  - 다우 -0.1%, S&P500 -0.2%, 나스닥 -0.4% - 엔비디아 +0.01%, 마이크론 -1.81%, ASML +4.28% - WTI 80.1달러, 미 10년물 금리 5.02%, 달러 ...",
+      "link": "https://t.me/HEDGECAT0301/3040",
+      "keywords": [
+        "수요",
+        "공급"
       ]
     },
     {
@@ -1884,98 +1913,24 @@
     }
   ],
   "specific": {
-    "053800": [
-      {
-        "source": "@IDEA_MEMO",
-        "date": "2026-12-28 16:00",
-        "text": "멀쩡한 사람을 정신나가게 만드는 주식  #안랩...",
-        "link": "https://t.me/IDEA_MEMO/29487"
-      },
-      {
-        "source": "@ONE_GOING",
-        "date": "2026-12-28 16:11",
-        "text": "이정도면 진정한 주식실력자라고 봐야겠죠😳  안철수는 안랩 주가가 밀리던 6월말부터 한달동안 세번으로 나눠서 매수.  저당시에 미장 AI보안 팔로알토, 크라우드스트라이크 고개들던 시기긴했는데...진짜 잘 사긴했슴다.   배울점 많다고 생각....",
-        "link": "https://t.me/ONE_GOING/4859"
-      },
-      {
-        "source": "@ONE_GOING",
-        "date": "2026-12-28 15:53",
-        "text": "1) 안랩은 코스닥 시총순위 6위로 최고 순위.   2) 안랩은 그동안 증권사 리포트 자체가 없었던 종목이죠. (지난달인가 한국투자증권이 낸게 전부) 이제 후행적으로 증권사도 내놓긴 할테고요.   3) 안랩을 7만원 언더에서 사서, 고가까지 끌고온 분들은... 흐름 통...",
-        "link": "https://t.me/ONE_GOING/4858"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-17 14:36",
-        "text": "[장 중 시황] AI, 반도체 호재 속 마이크론 실적에 쏠리는 시선 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI +1.97% 상승 / 5,138.88pt  (KOSDAQ: +0.99% 상승 / 739.74pt, KOSPI2...",
-        "link": "https://t.me/DAISHINSTRATEGY/6496"
-      },
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-25 19:00",
-        "text": "**📝 금주 노다지IR노트 정리** (2026.12.21~2026.12.25)  - 제목을 클릭하면 상세내용을 보실 수 있습니다  🔸 **모닝&마감 브리프** [26.12.24.(목) 뉴스 TOP10 - 유니온](https://contents.premium.naver....",
-        "link": "https://t.me/IRNOTE_YSTREET/5967"
-      },
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-24 10:32",
-        "text": "**[컨콜노트] 안랩, 최근 사고로 인해 보안 수요가 많이 늘고 있음**  ✅ 통합 보안 회사로 타사와 달리 모든 솔루션을 보유하고 있음  ✅ 최근 AI 보안이 이슈로 당사 또한 AI 쪽으로 확장함  ✅ 최근 보안 이슈로 인해 수요가 많이 늘고 있음  👉 [전문보기](...",
-        "link": "https://t.me/IRNOTE_YSTREET/5956"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 10:42",
-        "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-        "link": "https://t.me/SHINHANRESEARCH/54159"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-22 10:19",
-        "text": "마켓 뷰 (12월 22일) ▶ Summary: 반도체 투심 위축, 밀리는 K증시 - 코스피 5,210.71(-79.63p, -1.51%), 코스닥 749.42(-9.77p, -1.29%) - 국내증시 초반 낙폭 확대..장 중 코스피 5,200코〮스닥 750 이탈  · ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8142"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-21 10:20",
-        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 10:00",
-        "text": "마켓 뷰 (12월 17일) ▶️ Summary: 반도체, Up - 코스피 5,131.60(+91.91p, +1.82%), 코스닥 738.85(+6.33p, +0.86%) - 코스피 3%대 급등 출발 후 오름폭 축소..외국인 제한적 매도세  · 현대해상: 금융당국의 해약...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8127"
-      },
-      {
-        "source": "@EASOBI",
-        "date": "2026-12-28 16:00",
-        "text": "멀쩡한 사람을 정신나가게 만드는 주식  #안랩...",
-        "link": "https://t.me/EASOBI/17624"
-      },
-      {
-        "source": "@EASOBI",
-        "date": "2026-12-28 15:20",
-        "text": "안랩 시총순위 100위 입성 ㅋ...",
-        "link": "https://t.me/EASOBI/17621"
-      }
-    ],
     "000660": [
       {
         "source": "@IDEA_MEMO",
-        "date": "2026-12-27 15:00",
-        "text": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입 https://www.hankyung.com/article/202612273664i...",
-        "link": "https://t.me/IDEA_MEMO/29476"
-      },
-      {
-        "source": "@IDEA_MEMO",
-        "date": "2026-12-27 14:54",
-        "text": "[반도체·메모리] PER 2 미만인데 강한 랠리는 어렵다! 노무라가 경고한 신용 매물벽  * 노무라증권 기타오카 도모치카 수석주식전략가가 매경 단독 인터뷰에서 **개인 신용매수 잔액 과다로 작은 반등에도 매물이 나올 수 있다**며 새해 메모리주 급등 랠리에 선을 그음....",
-        "link": "https://t.me/IDEA_MEMO/29475"
+        "date": "2026-12-29 13:52",
+        "text": "🔍[**[단독]SK하이닉스, 청주 HBM 후공정 또 확장…HBM4E 대응 채비**](https://www.bloter.net/news/articleView.html?idxno=682630)...",
+        "link": "https://t.me/IDEA_MEMO/29509"
       },
       {
         "source": "@BRILLER_RESEARCH",
         "date": "2026-12-29 00:25",
         "text": "**[261228 배당락인 전일 시장 view]**  by **BRILLER**(t.me/BRILLER_Research)  기사에는 남은 2거래일 수급에 큰 변화가 없다면 순매도로 돌아선다고 되어 있습니다.  금일 투자자별 동향을 보면 개인은 코스피 -22,849억 매...",
         "link": "https://t.me/BRILLER_RESEARCH/4907"
+      },
+      {
+        "source": "@MSTARYUN",
+        "date": "2026-12-29 14:51",
+        "text": "**[한투증권 남채민] SK하이닉스, 청주 HBM 후공정 추가 증설. HBM4E 8단 조기 양산 대응**  - SK하이닉스는 12월 23일 청주 P&T3에서 2027년 1차 HBM 투자 장비 설치 관련 공사에 착수. 준공 예정일은 2027년 6월 30일  - 12월 1...",
+        "link": "https://t.me/MSTARYUN/11447"
       },
       {
         "source": "@MSTARYUN",
@@ -2056,12 +2011,6 @@
         "link": "https://t.me/DAISHINSTRATEGY/6491"
       },
       {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-15 14:35",
-        "text": "[장 중 시황] AI·Macro 경계심리 강화, 수급 불확실성까지 가세 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -3.41% 하락 / 4,956.07pt  (KOSDAQ: -0.11% 하락 / 733.34pt, KOSP...",
-        "link": "https://t.me/DAISHINSTRATEGY/6490"
-      },
-      {
         "source": "@IRNOTE_YSTREET",
         "date": "2026-12-28 16:59",
         "text": "**[마감브리프] 26.12.28.(월) 뉴스 TOP10 - 현대로템, 포스코인터내셔널, SK하이닉스, 삼성바이오로직스 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261228165...",
@@ -2084,6 +2033,12 @@
         "date": "2026-12-24 08:13",
         "text": "2026.12.24 07:37:28 기업명: SK하이닉스(시가총액: 838조 9,705억) A000660 보고서명: 투자판단관련주요경영사항  제목 : AI/반도체 Fund 출자 결정  * 주요내용  1. 출자 목적: AI 산업의 장기 성장 참여 및 투자 수익 제고   ...",
         "link": "https://t.me/YAZA_STOCK/12738"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 07:34",
+        "text": "[신한투자증권 IT팀 김형태, 박현우, 김예성, 김시찬]  12/29(화) 🕗Daily IT 예습하기  ✅ 반도체/장비  ▶️ ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다 (디일렉) https://alie.kr/9iJOFmI  ▶️ ...",
+        "link": "https://t.me/SHINHANRESEARCH/54181"
       },
       {
         "source": "@SHINHANRESEARCH",
@@ -2134,28 +2089,16 @@
         "link": "https://t.me/GLOBALMKTINSIGHT/8136"
       },
       {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 10:00",
-        "text": "마켓 뷰 (12월 17일) ▶️ Summary: 반도체, Up - 코스피 5,131.60(+91.91p, +1.82%), 코스닥 738.85(+6.33p, +0.86%) - 코스피 3%대 급등 출발 후 오름폭 축소..외국인 제한적 매도세  · 현대해상: 금융당국의 해약...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8127"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 08:59",
-        "text": "**월스파 뉴스(12/17)  OpenAI, 추가 신용한도 확보 난항..일부 은행 대출 확대에 부정적** Reuters에 따르면 OpenAI는 IPO를 앞두고 기존 약 52억달러 규모의 회전신용한도(Revolving Credit Facility) 확대를 추진하고 있으나...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8126"
-      },
-      {
-        "source": "@EASOBI",
-        "date": "2026-12-28 10:19",
-        "text": "SK하이닉스 : 이젠 아무도 닉스 주가를 얘기하지 않는다. 그래서 한번 쳐다보고 있는데 20일선 밑으로 내려가있다. 결국 고점대비 1/3토막난 지점에서 횡보하고 있군....",
-        "link": "https://t.me/EASOBI/17604"
-      },
-      {
         "source": "@TOPTOWNQUANT",
         "date": "2026-12-14 10:07",
         "text": "[DAOL퀀트 김경훈] Active Quant의 定石 - 12/14  **\"계속 도망가는 LONG, 내수로 모이는 SHORT?!\"**  4Q26분기 2번째 업데이트 (12.14 ~ 12.25)  **▪️ 시가총액 TOP3**  * 삼성전자, SK하이닉스 모두 NEUTR...",
         "link": "https://t.me/TOPTOWNQUANT/14039"
+      },
+      {
+        "source": "@SKSRESEARCH",
+        "date": "2026-12-29 08:04",
+        "text": "**SK증권 아침에 슥_2026.12.29**  **미국 - 쿠바 공습과 대중 반도체 규제 우려에 하락 마감** ㆍ 마이크론·퀄컴 등 반도체주 약세, 오라클·테슬라·메타 등 대형 기술주 부진   **유럽 - 방어주·에너지주 강세에 상승 마감** ㆍ 에너지·헬스케어 강세...",
+        "link": "https://t.me/SKSRESEARCH/9627"
       },
       {
         "source": "@SKSRESEARCH",
@@ -2174,6 +2117,12 @@
         "date": "2026-12-18 08:02",
         "text": "**SK증권 아침에 슥_2026.12.18**  **미국 - AI 반도체주 급등에 주요 지수 일제히 상승 마감** ㆍ 대규모 공급 계약과 저가 매수세에 엔비디아 급등, 필라델피아 반도체지수 강세   **유럽 - ECB 금리 인상·영란은행 동결 소화하며 일제히 상승 마감...",
         "link": "https://t.me/SKSRESEARCH/9607"
+      },
+      {
+        "source": "@HEDGECAT0301",
+        "date": "2026-12-29 07:45",
+        "text": "[12/29, 장 시작 전 생각: 복원모드와 파생모드, 키움 한지영]  - 다우 -0.1%, S&P500 -0.2%, 나스닥 -0.4% - 엔비디아 +0.01%, 마이크론 -1.81%, ASML +4.28% - WTI 80.1달러, 미 10년물 금리 5.02%, 달러 ...",
+        "link": "https://t.me/HEDGECAT0301/3040"
       },
       {
         "source": "@HEDGECAT0301",
@@ -2215,9 +2164,9 @@
     "005930": [
       {
         "source": "@IDEA_MEMO",
-        "date": "2026-12-27 14:54",
-        "text": "[반도체·메모리] PER 2 미만인데 강한 랠리는 어렵다! 노무라가 경고한 신용 매물벽  * 노무라증권 기타오카 도모치카 수석주식전략가가 매경 단독 인터뷰에서 **개인 신용매수 잔액 과다로 작은 반등에도 매물이 나올 수 있다**며 새해 메모리주 급등 랠리에 선을 그음....",
-        "link": "https://t.me/IDEA_MEMO/29475"
+        "date": "2026-12-29 07:17",
+        "text": "**😉**** 차트아재 소신발언**  삼성전자 13만원 무조건 내려온다 Sk하이닉스 75만원 무조건 내려온다  ..... 헉. 🤬🤬...",
+        "link": "https://t.me/IDEA_MEMO/29499"
       },
       {
         "source": "@ONE_GOING",
@@ -2304,12 +2253,6 @@
         "link": "https://t.me/DAISHINSTRATEGY/6493"
       },
       {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-15 14:35",
-        "text": "[장 중 시황] AI·Macro 경계심리 강화, 수급 불확실성까지 가세 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -3.41% 하락 / 4,956.07pt  (KOSDAQ: -0.11% 하락 / 733.34pt, KOSP...",
-        "link": "https://t.me/DAISHINSTRATEGY/6490"
-      },
-      {
         "source": "@IRNOTE_YSTREET",
         "date": "2026-12-28 10:51",
         "text": "**[탐방노트] 케이엠더블유, 미국 어퍼 C밴드 투자 27년 하반기 말부터 예상**  ✅ 올해 통신 부문 매출은 약 700억 원으로 예상되며, 70% 이상이 미국향  ✅ 어퍼 C밴드 경매가 내년 4월에 마무리되면 장비사 선정을 거쳐 내년 하반기 말 투자가 시작되고 28...",
@@ -2320,6 +2263,24 @@
         "date": "2026-12-21 13:24",
         "text": "21일 증권업계에 따르면 키움증권은 최근 보고서에서 삼성전자의 올해 영업이익을 378조원으로 전망하고 이 가운데 HBM이 차지하는 비중을 7%로 추산했다.  이를 금액으로 환산하면 약 26조5천억원이다. 삼성전자는 HBM 영업이익을 별도로 공개하지 않는다.  전체 D램...",
         "link": "https://t.me/YAZA_STOCK/12728"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 15:57",
+        "text": "국내 주식 마감 시황 - 12월 29일  『수급 손바뀜 속 KOSDAQ 아웃퍼폼』 시황 강진혁 ☎️02-3772-2329  코스피 5,238.44 (+1.93%), 코스닥 761.80 (+3.27%)  중단기 이평선 수렴 속 하락 추세 돌파 시도  금일 KOSPI, K...",
+        "link": "https://t.me/SHINHANRESEARCH/54193"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 11:11",
+        "text": "마켓레이더(12월 29일, 오전)    『배당락 이겨낸 KOSPI, 5,200p대 수렴하며 방향성 모색』 시황 강진혁 ☎02-3772-2329  KOSPI는 1.3% 상승한 5,206.4p. 지정학 리스크와 메모리 경쟁 우려 불구 반도체 저가매수세 유입 KOSDAQ은 ...",
+        "link": "https://t.me/SHINHANRESEARCH/54192"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 07:34",
+        "text": "[신한투자증권 IT팀 김형태, 박현우, 김예성, 김시찬]  12/29(화) 🕗Daily IT 예습하기  ✅ 반도체/장비  ▶️ ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다 (디일렉) https://alie.kr/9iJOFmI  ▶️ ...",
+        "link": "https://t.me/SHINHANRESEARCH/54181"
       },
       {
         "source": "@SHINHANRESEARCH",
@@ -2340,16 +2301,10 @@
         "link": "https://t.me/SHINHANRESEARCH/54167"
       },
       {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 15:57",
-        "text": "국내 주식 마감 시황 - 12월 24일  『조용히 맞이하는 연말』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,246.43 (+0.44%), 코스닥 737.23 (-0.45%)  삼성전자 호조에도 KOSPI 강보합  금일 KOSPI, KOSDAQ은 각각 +...",
-        "link": "https://t.me/SHINHANRESEARCH/54160"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 10:42",
-        "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-        "link": "https://t.me/SHINHANRESEARCH/54159"
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
@@ -2394,24 +2349,6 @@
         "link": "https://t.me/GLOBALMKTINSIGHT/8137"
       },
       {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 17:48",
-        "text": "한국&중국 마켓 클로징(12월 17일)  다시 돌아온 AI 트레이드  # 국내 마감 ▶️ Summary · 코스피 5,153.66(+2.26%), 코스닥 743.46(+1.49%) · 미국 반도체주 급등에 코스피·코스닥 동반 상승. 외국인은 코스피 10거래일 연속 순매...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8128"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 10:00",
-        "text": "마켓 뷰 (12월 17일) ▶️ Summary: 반도체, Up - 코스피 5,131.60(+91.91p, +1.82%), 코스닥 738.85(+6.33p, +0.86%) - 코스피 3%대 급등 출발 후 오름폭 축소..외국인 제한적 매도세  · 현대해상: 금융당국의 해약...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8127"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 08:59",
-        "text": "**월스파 뉴스(12/17)  OpenAI, 추가 신용한도 확보 난항..일부 은행 대출 확대에 부정적** Reuters에 따르면 OpenAI는 IPO를 앞두고 기존 약 52억달러 규모의 회전신용한도(Revolving Credit Facility) 확대를 추진하고 있으나...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8126"
-      },
-      {
         "source": "@TOPTOWNQUANT",
         "date": "2026-12-14 10:07",
         "text": "[DAOL퀀트 김경훈] Active Quant의 定石 - 12/14  **\"계속 도망가는 LONG, 내수로 모이는 SHORT?!\"**  4Q26분기 2번째 업데이트 (12.14 ~ 12.25)  **▪️ 시가총액 TOP3**  * 삼성전자, SK하이닉스 모두 NEUTR...",
@@ -2422,6 +2359,12 @@
         "date": "2026-12-21 07:48",
         "text": "📮[메리츠증권 통신/우주/미디어 정지수]  Meritz 통신서비스 Weekly 2026.12.21(월)  (Report) https://tinyurl.com/fwumt7ap  ▶ 12/18 기준 주가수익률:  SK텔레콤 (+1.0% WoW) KT (+1.2% WoW) ...",
         "link": "https://t.me/MERITZ_RESEARCH/45360"
+      },
+      {
+        "source": "@SKSRESEARCH",
+        "date": "2026-12-29 08:04",
+        "text": "**SK증권 아침에 슥_2026.12.29**  **미국 - 쿠바 공습과 대중 반도체 규제 우려에 하락 마감** ㆍ 마이크론·퀄컴 등 반도체주 약세, 오라클·테슬라·메타 등 대형 기술주 부진   **유럽 - 방어주·에너지주 강세에 상승 마감** ㆍ 에너지·헬스케어 강세...",
+        "link": "https://t.me/SKSRESEARCH/9627"
       },
       {
         "source": "@SKSRESEARCH",
@@ -2461,6 +2404,12 @@
       },
       {
         "source": "@HEDGECAT0301",
+        "date": "2026-12-29 07:45",
+        "text": "[12/29, 장 시작 전 생각: 복원모드와 파생모드, 키움 한지영]  - 다우 -0.1%, S&P500 -0.2%, 나스닥 -0.4% - 엔비디아 +0.01%, 마이크론 -1.81%, ASML +4.28% - WTI 80.1달러, 미 10년물 금리 5.02%, 달러 ...",
+        "link": "https://t.me/HEDGECAT0301/3040"
+      },
+      {
+        "source": "@HEDGECAT0301",
         "date": "2026-12-28 07:37",
         "text": "[12/28,  Kiwoom Weekly, 키움 전략 한지영]  \"연말까지 펼쳐지는 공방전\"  ------  <Weekly Three Points>  a.  금요일 미국 3대 지수는 조기 폐장 및 25일 휴장 관망심리 속 대중 반도체 규제 부담 지속에도, 미중 무역 휴...",
         "link": "https://t.me/HEDGECAT0301/3039"
@@ -2484,54 +2433,78 @@
         "link": "https://t.me/HEDGECAT0301/3027"
       }
     ],
-    "068270": [
+    "053800": [
       {
-        "source": "@JAKE8LEE",
-        "date": "2026-12-28 13:53",
-        "text": "**[Google deepmind & Isomorphic Labs]**  **지금 AI 바이오를 봐야 하는 이유는 구글. 구글이 인수한 딥마인드가 AI 신약 개발의 시초**  **Q. 딥마인드는 무엇을 하는 곳인가?** A.  **단백질 구조 예측 AI '알파폴드'를 ...",
-        "link": "https://t.me/JAKE8LEE/14957"
+        "source": "@IDEA_MEMO",
+        "date": "2026-12-28 16:00",
+        "text": "멀쩡한 사람을 정신나가게 만드는 주식  #안랩...",
+        "link": "https://t.me/IDEA_MEMO/29487"
+      },
+      {
+        "source": "@ONE_GOING",
+        "date": "2026-12-28 16:11",
+        "text": "이정도면 진정한 주식실력자라고 봐야겠죠😳  안철수는 안랩 주가가 밀리던 6월말부터 한달동안 세번으로 나눠서 매수.  저당시에 미장 AI보안 팔로알토, 크라우드스트라이크 고개들던 시기긴했는데...진짜 잘 사긴했슴다.   배울점 많다고 생각....",
+        "link": "https://t.me/ONE_GOING/4859"
+      },
+      {
+        "source": "@ONE_GOING",
+        "date": "2026-12-28 15:53",
+        "text": "1) 안랩은 코스닥 시총순위 6위로 최고 순위.   2) 안랩은 그동안 증권사 리포트 자체가 없었던 종목이죠. (지난달인가 한국투자증권이 낸게 전부) 이제 후행적으로 증권사도 내놓긴 할테고요.   3) 안랩을 7만원 언더에서 사서, 고가까지 끌고온 분들은... 흐름 통...",
+        "link": "https://t.me/ONE_GOING/4858"
       },
       {
         "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-28 14:44",
-        "text": "[장 중 시황] 대중 반도체 수출규제에 눌린 KOSPI, 배당락 전 매수세 제한 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 35분): KOSPI -2.13% 하락 / 5,134.54pt  (KOSDAQ: -0.31% 하락 / 734.91pt,...",
-        "link": "https://t.me/DAISHINSTRATEGY/6518"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-22 15:18",
-        "text": "[장 중 시황] 대중 반도체 수출규제와 수급 부담, 하루 만에 되돌려진 상승세. KOSPI 15일선 재차 이탈 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI -2.37% 하락 / 5,164.73pt  (KOSDAQ: -2.1...",
-        "link": "https://t.me/DAISHINSTRATEGY/6506"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-15 14:35",
-        "text": "[장 중 시황] AI·Macro 경계심리 강화, 수급 불확실성까지 가세 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -3.41% 하락 / 4,956.07pt  (KOSDAQ: -0.11% 하락 / 733.34pt, KOSP...",
-        "link": "https://t.me/DAISHINSTRATEGY/6490"
+        "date": "2026-12-17 14:36",
+        "text": "[장 중 시황] AI, 반도체 호재 속 마이크론 실적에 쏠리는 시선 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI +1.97% 상승 / 5,138.88pt  (KOSDAQ: +0.99% 상승 / 739.74pt, KOSPI2...",
+        "link": "https://t.me/DAISHINSTRATEGY/6496"
       },
       {
         "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-23 17:01",
-        "text": "**[마감브리프] 26.12.23.(수) 뉴스 TOP10 - HD현대, 삼양식품, 셀트리온, 기아 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261223170012164op)  ❤...",
-        "link": "https://t.me/IRNOTE_YSTREET/5953"
+        "date": "2026-12-25 19:00",
+        "text": "**📝 금주 노다지IR노트 정리** (2026.12.21~2026.12.25)  - 제목을 클릭하면 상세내용을 보실 수 있습니다  🔸 **모닝&마감 브리프** [26.12.24.(목) 뉴스 TOP10 - 유니온](https://contents.premium.naver....",
+        "link": "https://t.me/IRNOTE_YSTREET/5967"
+      },
+      {
+        "source": "@IRNOTE_YSTREET",
+        "date": "2026-12-24 10:32",
+        "text": "**[컨콜노트] 안랩, 최근 사고로 인해 보안 수요가 많이 늘고 있음**  ✅ 통합 보안 회사로 타사와 달리 모든 솔루션을 보유하고 있음  ✅ 최근 AI 보안이 이슈로 당사 또한 AI 쪽으로 확장함  ✅ 최근 보안 이슈로 인해 수요가 많이 늘고 있음  👉 [전문보기](...",
+        "link": "https://t.me/IRNOTE_YSTREET/5956"
       },
       {
         "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 16:03",
-        "text": "국내 주식 마감 시황 - 12월 28일  『반도체 노이즈와 연말 수급 이슈』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,139.09 (-2.05%), 코스닥 737.70 (+0.06%)  반도체 대형주 약세 속 5,200p 하회  금일 KOSPI, KOS...",
-        "link": "https://t.me/SHINHANRESEARCH/54177"
+        "date": "2026-12-29 11:11",
+        "text": "마켓레이더(12월 29일, 오전)    『배당락 이겨낸 KOSPI, 5,200p대 수렴하며 방향성 모색』 시황 강진혁 ☎02-3772-2329  KOSPI는 1.3% 상승한 5,206.4p. 지정학 리스크와 메모리 경쟁 우려 불구 반도체 저가매수세 유입 KOSDAQ은 ...",
+        "link": "https://t.me/SHINHANRESEARCH/54192"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-28 10:23",
-        "text": "[Weekly Flow Monitor] 한국 현물·선물/옵션·ETF 매매 동향(12/18~24)∥미래에셋증권 김석환, 윤재홍  ▼[자료 링크] https://han.gl/CKuU1   *데이터는 주간(5거래일) 합산치 📌[현물 매매 동향] - 주간 외국인 순매도 지속됐...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8153"
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-28 10:21",
-        "text": "마켓 뷰 (12월 28일) ▶️ Summary: 코스피와 코스닥 엇갈린 행보 - 코스피 5,230.40(-16.03P, -0.31%), 코스닥 742.91(+5.68p, +0.77%) - 코스피와 코스닥 엇갈린 행보. 반도체 약세에 코스피 ↓, 제약/헬스케어 강세에 코...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8152"
+        "date": "2026-12-22 10:19",
+        "text": "마켓 뷰 (12월 22일) ▶ Summary: 반도체 투심 위축, 밀리는 K증시 - 코스피 5,210.71(-79.63p, -1.51%), 코스닥 749.42(-9.77p, -1.29%) - 국내증시 초반 낙폭 확대..장 중 코스피 5,200코〮스닥 750 이탈  · ...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8142"
+      },
+      {
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-21 10:20",
+        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
+      },
+      {
+        "source": "@EASOBI",
+        "date": "2026-12-28 16:00",
+        "text": "멀쩡한 사람을 정신나가게 만드는 주식  #안랩...",
+        "link": "https://t.me/EASOBI/17624"
+      },
+      {
+        "source": "@EASOBI",
+        "date": "2026-12-28 15:20",
+        "text": "안랩 시총순위 100위 입성 ㅋ...",
+        "link": "https://t.me/EASOBI/17621"
       }
     ],
     "005380": [
@@ -2579,6 +2552,12 @@
       },
       {
         "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 07:06",
+        "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261229) ::  **▶️ 보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매...",
+        "link": "https://t.me/SHINHANRESEARCH/54179"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
         "date": "2026-12-28 10:44",
         "text": "마켓레이더(12월 28일, 오전)  리서치본부 주식전략팀  『반도체 피해 가는 산타』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 1.4% 하락한 5,171.0p. 美中 무역 분쟁+수급 이슈 소화하는 가운데 반도체 부진에 하락 KOSDAQ은 0.1% 상승...",
         "link": "https://t.me/SHINHANRESEARCH/54176"
@@ -2588,24 +2567,6 @@
         "date": "2026-12-28 06:45",
         "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261228) ::  **▶ 美 반도체 봉쇄 서명 D-4…中 희토류 보복 엄포에 韓 차·방산 긴장** : 트...",
         "link": "https://t.me/SHINHANRESEARCH/54165"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 16:13",
-        "text": "**◆ 자동차/철강금속 Weekly (2026.12.18)** → http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355668  **◆ Top Gainers (WoW %)** - 자동차/타이어/부품:...",
-        "link": "https://t.me/SHINHANRESEARCH/54161"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 15:57",
-        "text": "국내 주식 마감 시황 - 12월 24일  『조용히 맞이하는 연말』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,246.43 (+0.44%), 코스닥 737.23 (-0.45%)  삼성전자 호조에도 KOSPI 강보합  금일 KOSPI, KOSDAQ은 각각 +...",
-        "link": "https://t.me/SHINHANRESEARCH/54160"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 10:42",
-        "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-        "link": "https://t.me/SHINHANRESEARCH/54159"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
@@ -2644,6 +2605,58 @@
         "link": "https://t.me/SKSRESEARCH/9613"
       }
     ],
+    "006400": [
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-29 14:52",
+        "text": "[장 중 시황] 쿠바 공습 여파 제한적, 악재 선반영 인식에 KOSPI 5,200선 회복 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 50분): KOSPI +1.82% 상승 / 5,232.70pt  (KOSDAQ: +2.92% 상승 / 759....",
+        "link": "https://t.me/DAISHINSTRATEGY/6520"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 15:57",
+        "text": "국내 주식 마감 시황 - 12월 29일  『수급 손바뀜 속 KOSDAQ 아웃퍼폼』 시황 강진혁 ☎️02-3772-2329  코스피 5,238.44 (+1.93%), 코스닥 761.80 (+3.27%)  중단기 이평선 수렴 속 하락 추세 돌파 시도  금일 KOSPI, K...",
+        "link": "https://t.me/SHINHANRESEARCH/54193"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 07:06",
+        "text": "**신한 자동차/철강금속 박광래**  !! 신한 자동차/철강금속 텔레그램 채널 !! → https://t.me/shinhan_park  :: 신한 자동차 뉴스 (261229) ::  **▶️ 보스턴다이내믹스, 아틀라스 '로봇 손' 양산 총괄 뽑는다...\"韓 공급사와 매...",
+        "link": "https://t.me/SHINHANRESEARCH/54179"
+      },
+      {
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-28 10:23",
+        "text": "[Weekly Flow Monitor] 한국 현물·선물/옵션·ETF 매매 동향(12/18~24)∥미래에셋증권 김석환, 윤재홍  ▼[자료 링크] https://han.gl/CKuU1   *데이터는 주간(5거래일) 합산치 📌[현물 매매 동향] - 주간 외국인 순매도 지속됐...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8153"
+      },
+      {
+        "source": "@MERITZ_RESEARCH",
+        "date": "2026-12-21 09:50",
+        "text": "📮[메리츠증권 이차전지/석유화학 노우호]  12.21(월) 이수스페셜티케미컬   Issue Comment URL: 20261221083240382K_02.pdf   2027년 전고체 전지 공급망 선도 기업  [2027년 전고체 모멘텀 고조] 현재 전고체 전지 산업은 기...",
+        "link": "https://t.me/MERITZ_RESEARCH/45366"
+      }
+    ],
+    "009830": [
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-29 14:52",
+        "text": "[장 중 시황] 쿠바 공습 여파 제한적, 악재 선반영 인식에 KOSPI 5,200선 회복 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 50분): KOSPI +1.82% 상승 / 5,232.70pt  (KOSDAQ: +2.92% 상승 / 759....",
+        "link": "https://t.me/DAISHINSTRATEGY/6520"
+      },
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-28 14:44",
+        "text": "[장 중 시황] 대중 반도체 수출규제에 눌린 KOSPI, 배당락 전 매수세 제한 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 35분): KOSPI -2.13% 하락 / 5,134.54pt  (KOSDAQ: -0.31% 하락 / 734.91pt,...",
+        "link": "https://t.me/DAISHINSTRATEGY/6518"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 15:57",
+        "text": "국내 주식 마감 시황 - 12월 29일  『수급 손바뀜 속 KOSDAQ 아웃퍼폼』 시황 강진혁 ☎️02-3772-2329  코스피 5,238.44 (+1.93%), 코스닥 761.80 (+3.27%)  중단기 이평선 수렴 속 하락 추세 돌파 시도  금일 KOSPI, K...",
+        "link": "https://t.me/SHINHANRESEARCH/54193"
+      }
+    ],
     "402340": [
       {
         "source": "@DAISHINSTRATEGY",
@@ -2680,92 +2693,6 @@
         "date": "2026-12-16 14:59",
         "text": "[장 중 시황] 되돌림이 주도한 반등, 불확실성은 여전 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI +0.34% 상승 / 5,026.87pt  (KOSDAQ: -1.44% 하락 / 729.85pt, KOSPI200: +0....",
         "link": "https://t.me/DAISHINSTRATEGY/6493"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-15 14:35",
-        "text": "[장 중 시황] AI·Macro 경계심리 강화, 수급 불확실성까지 가세 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -3.41% 하락 / 4,956.07pt  (KOSDAQ: -0.11% 하락 / 733.34pt, KOSP...",
-        "link": "https://t.me/DAISHINSTRATEGY/6490"
-      }
-    ],
-    "012330": [
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-28 14:44",
-        "text": "[장 중 시황] 대중 반도체 수출규제에 눌린 KOSPI, 배당락 전 매수세 제한 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 35분): KOSPI -2.13% 하락 / 5,134.54pt  (KOSDAQ: -0.31% 하락 / 734.91pt,...",
-        "link": "https://t.me/DAISHINSTRATEGY/6518"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-24 15:04",
-        "text": "[장 중 시황] 대외 정책 불확실성 완화, 외국인 매도세에 상승 탄력 제한 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI +0.66% 상승 / 5,257.76pt  (KOSDAQ: -0.43% 하락 / 737.36pt, KO...",
-        "link": "https://t.me/DAISHINSTRATEGY/6512"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-21 14:55",
-        "text": "[장 중 시황] 수출 서프라이즈에 반도체 강세, 자동차·방산으로 매수세 확산. KOSPI 40일선 돌파 시도 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 45분): KOSPI +2.58% 상승 / 5,283.56pt  (KOSDAQ: +1.45...",
-        "link": "https://t.me/DAISHINSTRATEGY/6504"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-18 14:38",
-        "text": "[장 중 시황] 마이크론 셀온에 반도체 숨고르기, 비반도체 순환매 강화 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI -0.17% 하락 / 5,144.73pt  (KOSDAQ: +0.73% 상승 / 748.87pt, KOSP...",
-        "link": "https://t.me/DAISHINSTRATEGY/6498"
-      },
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-25 19:00",
-        "text": "**📝 금주 노다지IR노트 정리** (2026.12.21~2026.12.25)  - 제목을 클릭하면 상세내용을 보실 수 있습니다  🔸 **모닝&마감 브리프** [26.12.24.(목) 뉴스 TOP10 - 유니온](https://contents.premium.naver....",
-        "link": "https://t.me/IRNOTE_YSTREET/5967"
-      },
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-24 13:01",
-        "text": "**[컨콜노트] 현대모비스, 4분기에는 실적 개선될 것**  ✅ 3분기는 여러 외부 변수로 인해 아쉬운 실적을 기록했음  ✅ 4분기는 실적이 개선될 것으로 전망함  ✅ CES 2027에 자체 로봇 부품 등을 선보일 예정임  👉 [전문보기](https://contents...",
-        "link": "https://t.me/IRNOTE_YSTREET/5960"
-      },
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-24 08:39",
-        "text": "**[모닝브리프] 26.12.24.(목) 뉴스 TOP10 - LG에너지솔루션, 현대모비스, SK하이닉스, 에이비엘바이오 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261224083...",
-        "link": "https://t.me/IRNOTE_YSTREET/5954"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 07:42",
-        "text": "[신한투자증권 김아람] LIG아큐버 세 자릿수 이익 체력  ▶️ 스페이스X향 직납 여부 확인이 Key . 3년 만에 세 자릿수 이익 체력 회복. 향후 주가재료는 스페이스X에 무선망 최적화, 시험장비, 스몰셀 판매해 외형 성장 이어갈지 여부. 2027년초 스페이스X 미팅...",
-        "link": "https://t.me/SHINHANRESEARCH/54166"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 08:17",
-        "text": "<신한생각> ★ Daily 신한 생각 12월 24일 신한투자증권 리서치본부  ▶️Top down 신흥국 주식전략; 중국발 반도체 노이즈의 이면 [신승웅] 해외 채권전략; 2027년 상반기 유럽 기간 프리미엄 점검 [고다영] 국내크레딧; 미래대응기금 수요 추정. 더 강해...",
-        "link": "https://t.me/SHINHANRESEARCH/54156"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 07:58",
-        "text": "**『현대모비스(012330.KS) - 모비스의 새로운 Saga를 기다리며』** **기업분석부 박광래**  **▶️신한생각: 제조 정상화, 고부가가치 사업 확대, 주주환원을 동시에 진행 중** - 2027년 사업 재편 성과가 가시화되고 2028년부터 SDV·로보틱스가 ...",
-        "link": "https://t.me/SHINHANRESEARCH/54149"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-24 10:28",
-        "text": "마켓 뷰 (12월 24일) ▶ Summary: 산타가 오긴 하려나요 - 코스피 5,248.82(+25.38p, +0.49%), 코스닥 741.05(+0.52p, +0.07%) - 연휴 앞두고 거래 한산한 가운데 1%대 상승 출발 후 상승폭 반납  · 비에이치: 애플과 ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8150"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-21 10:20",
-        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-18 16:47",
-        "text": "한국&중국 마켓 클로징(12월 18일)   반도체 주춤, 바이오·조선 강세   # 국내 마감 ▶️ Summary · 코스피 5,150.48(-0.06%), 코스닥 746.92(+0.47%) · 반도체 등 대형주 부진에 코스피 상승폭 반납 후 약보합 마감 · 달러-원 환...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8134"
       }
     ],
     "064400": [
@@ -2794,6 +2721,38 @@
         "link": "https://t.me/GLOBALMKTINSIGHT/8153"
       }
     ],
+    "018260": [
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-24 15:04",
+        "text": "[장 중 시황] 대외 정책 불확실성 완화, 외국인 매도세에 상승 탄력 제한 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI +0.66% 상승 / 5,257.76pt  (KOSDAQ: -0.43% 하락 / 737.36pt, KO...",
+        "link": "https://t.me/DAISHINSTRATEGY/6512"
+      },
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-21 14:55",
+        "text": "[장 중 시황] 수출 서프라이즈에 반도체 강세, 자동차·방산으로 매수세 확산. KOSPI 40일선 돌파 시도 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 45분): KOSPI +2.58% 상승 / 5,283.56pt  (KOSDAQ: +1.45...",
+        "link": "https://t.me/DAISHINSTRATEGY/6504"
+      },
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-17 14:36",
+        "text": "[장 중 시황] AI, 반도체 호재 속 마이크론 실적에 쏠리는 시선 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI +1.97% 상승 / 5,138.88pt  (KOSDAQ: +0.99% 상승 / 739.74pt, KOSPI2...",
+        "link": "https://t.me/DAISHINSTRATEGY/6496"
+      },
+      {
+        "source": "@DAISHINSTRATEGY",
+        "date": "2026-12-16 14:59",
+        "text": "[장 중 시황] 되돌림이 주도한 반등, 불확실성은 여전 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI +0.34% 상승 / 5,026.87pt  (KOSDAQ: -1.44% 하락 / 729.85pt, KOSPI200: +0....",
+        "link": "https://t.me/DAISHINSTRATEGY/6493"
+      },
+      {
+        "source": "@IRNOTE_YSTREET",
+        "date": "2026-12-25 19:00",
+        "text": "**📝 금주 노다지IR노트 정리** (2026.12.21~2026.12.25)  - 제목을 클릭하면 상세내용을 보실 수 있습니다  🔸 **모닝&마감 브리프** [26.12.24.(목) 뉴스 TOP10 - 유니온](https://contents.premium.naver....",
+        "link": "https://t.me/IRNOTE_YSTREET/5967"
+      }
+    ],
     "005935": [
       {
         "source": "@DAISHINSTRATEGY",
@@ -2817,6 +2776,12 @@
       },
       {
         "source": "@SHINHANRESEARCH",
+        "date": "2026-12-29 07:34",
+        "text": "[신한투자증권 IT팀 김형태, 박현우, 김예성, 김시찬]  12/29(화) 🕗Daily IT 예습하기  ✅ 반도체/장비  ▶️ ISC, 사상 첫 분기 매출 1000억원 돌파 예고…HBM4E 소켓 발주 늘었다 (디일렉) https://alie.kr/9iJOFmI  ▶️ ...",
+        "link": "https://t.me/SHINHANRESEARCH/54181"
+      },
+      {
+        "source": "@SHINHANRESEARCH",
         "date": "2026-12-28 07:54",
         "text": "[신한투자증권 IT팀 김형태, 박현우, 김예성, 김시찬]  12/28(월) 🕗Daily IT 예습하기  ✅ 반도체/장비  ▶️ SK하이닉스, HBM4E 8단 조기양산 승부수…삼전닉스 경쟁 본격화 (SBS) https://alie.kr/6ikVDgU  ▶️ 내년 HBM ...",
         "link": "https://t.me/SHINHANRESEARCH/54167"
@@ -2834,103 +2799,7 @@
         "link": "https://t.me/GLOBALMKTINSIGHT/8137"
       }
     ],
-    "229640": [
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-23 14:47",
-        "text": "[장 중 시황] AI 투자심리 위축 지속, 비반도체 순환매가 견인하는 KOSPI 반등 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 35분): KOSPI +0.77% 상승 / 5,213.21pt  (KOSDAQ: -0.75% 하락 / 738.66...",
-        "link": "https://t.me/DAISHINSTRATEGY/6509"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 16:03",
-        "text": "국내 주식 마감 시황 - 12월 28일  『반도체 노이즈와 연말 수급 이슈』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,139.09 (-2.05%), 코스닥 737.70 (+0.06%)  반도체 대형주 약세 속 5,200p 하회  금일 KOSPI, KOS...",
-        "link": "https://t.me/SHINHANRESEARCH/54177"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 10:44",
-        "text": "마켓레이더(12월 28일, 오전)  리서치본부 주식전략팀  『반도체 피해 가는 산타』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 1.4% 하락한 5,171.0p. 美中 무역 분쟁+수급 이슈 소화하는 가운데 반도체 부진에 하락 KOSDAQ은 0.1% 상승...",
-        "link": "https://t.me/SHINHANRESEARCH/54176"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 08:00",
-        "text": "**# 신한 유틸리티/신재생 Weekly Power Up (26년 12월 4주차) [신한 유틸리티 한승훈 / 신재생 최민기]**  **► [유틸리티] PJM 용량경매, 가격 상승만으로는 부족하다**  • 12/22 PJM 2029/30년 용량경매 낙찰가격은 337.83...",
-        "link": "https://t.me/SHINHANRESEARCH/54169"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-23 10:43",
-        "text": "마켓 뷰 (12월 23일) ▶ Summary: 외인·기관 순매수 출발  - 코스피 5,277.97(+104.65p, +2.04%), 코스닥 743.41(-0.840p, -0.13%)  - 美 반도체 수출 통제와 미중 갈등 부각에도 코스피 2% 상승 출발해 5,200선 ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8146"
-      }
-    ],
-    "079550": [
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-22 15:18",
-        "text": "[장 중 시황] 대중 반도체 수출규제와 수급 부담, 하루 만에 되돌려진 상승세. KOSPI 15일선 재차 이탈 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 55분): KOSPI -2.37% 하락 / 5,164.73pt  (KOSDAQ: -2.1...",
-        "link": "https://t.me/DAISHINSTRATEGY/6506"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-21 14:55",
-        "text": "[장 중 시황] 수출 서프라이즈에 반도체 강세, 자동차·방산으로 매수세 확산. KOSPI 40일선 돌파 시도 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 45분): KOSPI +2.58% 상승 / 5,283.56pt  (KOSDAQ: +1.45...",
-        "link": "https://t.me/DAISHINSTRATEGY/6504"
-      },
-      {
-        "source": "@DAISHINSTRATEGY",
-        "date": "2026-12-17 14:36",
-        "text": "[장 중 시황] AI, 반도체 호재 속 마이크론 실적에 쏠리는 시선 [FICC리서치부 전략/시황: 이경민]  - 국내 증시 수익률(14시 30분): KOSPI +1.97% 상승 / 5,138.88pt  (KOSDAQ: +0.99% 상승 / 739.74pt, KOSPI2...",
-        "link": "https://t.me/DAISHINSTRATEGY/6496"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-24 10:28",
-        "text": "마켓 뷰 (12월 24일) ▶ Summary: 산타가 오긴 하려나요 - 코스피 5,248.82(+25.38p, +0.49%), 코스닥 741.05(+0.52p, +0.07%) - 연휴 앞두고 거래 한산한 가운데 1%대 상승 출발 후 상승폭 반납  · 비에이치: 애플과 ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8150"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-23 10:43",
-        "text": "마켓 뷰 (12월 23일) ▶ Summary: 외인·기관 순매수 출발  - 코스피 5,277.97(+104.65p, +2.04%), 코스닥 743.41(-0.840p, -0.13%)  - 美 반도체 수출 통제와 미중 갈등 부각에도 코스피 2% 상승 출발해 5,200선 ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8146"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-22 10:19",
-        "text": "마켓 뷰 (12월 22일) ▶ Summary: 반도체 투심 위축, 밀리는 K증시 - 코스피 5,210.71(-79.63p, -1.51%), 코스닥 749.42(-9.77p, -1.29%) - 국내증시 초반 낙폭 확대..장 중 코스피 5,200코〮스닥 750 이탈  · ...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8142"
-      }
-    ],
-    "108490": [
-      {
-        "source": "@IRNOTE_YSTREET",
-        "date": "2026-12-28 08:39",
-        "text": "**[모닝브리프] 26.12.28.(월) 뉴스 TOP10 - 한화, 포스코퓨처엠, 로보티즈, 엘앤에프 등**   👉 [전문보기](https://contents.premium.naver.com/ystreet/irnote/contents/261228083735302os) ...",
-        "link": "https://t.me/IRNOTE_YSTREET/5968"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 16:03",
-        "text": "국내 주식 마감 시황 - 12월 28일  『반도체 노이즈와 연말 수급 이슈』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,139.09 (-2.05%), 코스닥 737.70 (+0.06%)  반도체 대형주 약세 속 5,200p 하회  금일 KOSPI, KOS...",
-        "link": "https://t.me/SHINHANRESEARCH/54177"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-28 10:44",
-        "text": "마켓레이더(12월 28일, 오전)  리서치본부 주식전략팀  『반도체 피해 가는 산타』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 1.4% 하락한 5,171.0p. 美中 무역 분쟁+수급 이슈 소화하는 가운데 반도체 부진에 하락 KOSDAQ은 0.1% 상승...",
-        "link": "https://t.me/SHINHANRESEARCH/54176"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-21 10:20",
-        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
-      }
-    ],
-    "066570": [
+    "178320": [
       {
         "source": "@SHINHANRESEARCH",
         "date": "2026-12-28 07:54",
@@ -2939,67 +2808,43 @@
       },
       {
         "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-24 16:47",
-        "text": "한국&중국 마켓 클로징(12월 24일)   오늘의 산타는 ‘기관’   # 국내 마감 ▶️ Summary · 코스피 5,246.42(+0.44%), 코스닥 737.23(-0.45%) · 코스피, 미·중 무역갈등 완화 기대와 기관 매수세에 상승 · 트럼프 대통령, \"대중국...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8151"
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-21 17:04",
-        "text": "한국&중국 마켓 클로징(12월 21일)   피지컬 AI 강세, 5,300선 눈앞   # 국내 마감 ▶️ Summary · 코스피 5,290.34(+2.72%), 코스닥 759.19(+1.64%) · CES 기대감·보안주 강세에 양대 지수 상승 마감. 기관은 코스피·코스...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8139"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-21 10:20",
-        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
+        "source": "@EASOBI",
+        "date": "2026-12-29 13:01",
+        "text": "📊 **영업이익 컨센서스 급변** — 2026Q3 (서프 1·쇼크 0) 🚀 **서진시스템**(178320) 524억 → 590억 (+12.6% · 2026Q4 · 컨센 3곳)  __직전 스냅샷(2026-12-28 19:10) 대비 이번 분기 영업이익 컨센 평균 변화__...",
+        "link": "https://t.me/EASOBI/17638"
       },
       {
         "source": "@SKSRESEARCH",
-        "date": "2026-12-22 07:51",
-        "text": "**SK증권 아침에 슥_2026.12.22**  **미국 - 대형 기술주 강세에 3대 지수 소폭 상승** ㆍ 씨티 기술주 투자의견 상향 등 2027년 증시 낙관론 확대, 10년물 금리 5% 돌파는 부담  **유럽 - 방산·자동차주 강세에 일제히 상승** ㆍ 산타 랠리 ...",
-        "link": "https://t.me/SKSRESEARCH/9613"
+        "date": "2026-12-29 07:00",
+        "text": "**[SK증권 미래산업/미드스몰캡] Analyst 나승두** (nsdoo@sks.co.kr/3773-8891)     **▶️ 서진시스템(A178320) 매수/70,000원**   **투자 매력 높아진 지금이 비중 확대 시점**   - Signal: 꾸준한 반도체, 빠...",
+        "link": "https://t.me/SKSRESEARCH/9626"
       }
     ],
     "0091L0": [
       {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 15:57",
-        "text": "국내 주식 마감 시황 - 12월 24일  『조용히 맞이하는 연말』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,246.43 (+0.44%), 코스닥 737.23 (-0.45%)  삼성전자 호조에도 KOSPI 강보합  금일 KOSPI, KOSDAQ은 각각 +...",
-        "link": "https://t.me/SHINHANRESEARCH/54160"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 10:42",
-        "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-        "link": "https://t.me/SHINHANRESEARCH/54159"
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
         "date": "2026-12-21 10:20",
         "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
         "link": "https://t.me/GLOBALMKTINSIGHT/8138"
-      },
-      {
-        "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-17 10:00",
-        "text": "마켓 뷰 (12월 17일) ▶️ Summary: 반도체, Up - 코스피 5,131.60(+91.91p, +1.82%), 코스닥 738.85(+6.33p, +0.86%) - 코스피 3%대 급등 출발 후 오름폭 축소..외국인 제한적 매도세  · 현대해상: 금융당국의 해약...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8127"
       }
     ],
     "0158J0": [
       {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 15:57",
-        "text": "국내 주식 마감 시황 - 12월 24일  『조용히 맞이하는 연말』 투자전략부 김기백 ☎️02-3772-2649  코스피 5,246.43 (+0.44%), 코스닥 737.23 (-0.45%)  삼성전자 호조에도 KOSPI 강보합  금일 KOSPI, KOSDAQ은 각각 +...",
-        "link": "https://t.me/SHINHANRESEARCH/54160"
-      },
-      {
-        "source": "@SHINHANRESEARCH",
-        "date": "2026-12-24 10:42",
-        "text": "마켓레이더(12월 24일, 오전)  리서치본부 주식전략팀  『연휴 앞두고 제한적 움직임』 투자전략부 김기백 ☎️02-3772-2649  KOSPI는 0.9% 상승한 5,268.2p. 무난했던 물가 지표와 美中 무역 휴전 영향에 소폭 반등 흐름 유지 KOSDAQ은 0.1...",
-        "link": "https://t.me/SHINHANRESEARCH/54159"
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
         "source": "@GLOBALMKTINSIGHT",
@@ -3014,18 +2859,32 @@
         "link": "https://t.me/GLOBALMKTINSIGHT/8147"
       }
     ],
-    "006400": [
+    "356680": [
       {
         "source": "@GLOBALMKTINSIGHT",
-        "date": "2026-12-28 10:23",
-        "text": "[Weekly Flow Monitor] 한국 현물·선물/옵션·ETF 매매 동향(12/18~24)∥미래에셋증권 김석환, 윤재홍  ▼[자료 링크] https://han.gl/CKuU1   *데이터는 주간(5거래일) 합산치 📌[현물 매매 동향] - 주간 외국인 순매도 지속됐...",
-        "link": "https://t.me/GLOBALMKTINSIGHT/8153"
+        "date": "2026-12-29 10:50",
+        "text": "마켓 뷰 (12월 29일) ▶ Summary: 기관 수급 약화 - 코스피 5,191.81(+52.72p, +1.03%), 코스닥 744.25(+6.55p, +0.89%) - 방산, 보안 등 테마 강세에 반도체주 상승 더해져 코스피 장 중 1%대 강세  · 삼성전자: 4...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8157"
       },
       {
-        "source": "@MERITZ_RESEARCH",
-        "date": "2026-12-21 09:50",
-        "text": "📮[메리츠증권 이차전지/석유화학 노우호]  12.21(월) 이수스페셜티케미컬   Issue Comment URL: 20261221083240382K_02.pdf   2027년 전고체 전지 공급망 선도 기업  [2027년 전고체 모멘텀 고조] 현재 전고체 전지 산업은 기...",
-        "link": "https://t.me/MERITZ_RESEARCH/45366"
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-21 10:20",
+        "text": "마켓 뷰 (12월 21일) ▶ Summary: 오늘은 로봇, 보안 - 코스피 5,183.87(+33.39p, +0.65%), 코스닥 758.96(+12.04p, +1.61%) - 국내증시 반등 출발..반도체주 상대적 약세에 지수 상승동력 약화  · 비대면진료: 24일부...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8138"
+      }
+    ],
+    "273940": [
+      {
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-22 10:19",
+        "text": "마켓 뷰 (12월 22일) ▶ Summary: 반도체 투심 위축, 밀리는 K증시 - 코스피 5,210.71(-79.63p, -1.51%), 코스닥 749.42(-9.77p, -1.29%) - 국내증시 초반 낙폭 확대..장 중 코스피 5,200코〮스닥 750 이탈  · ...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8142"
+      },
+      {
+        "source": "@GLOBALMKTINSIGHT",
+        "date": "2026-12-21 17:04",
+        "text": "한국&중국 마켓 클로징(12월 21일)   피지컬 AI 강세, 5,300선 눈앞   # 국내 마감 ▶️ Summary · 코스피 5,290.34(+2.72%), 코스닥 759.19(+1.64%) · CES 기대감·보안주 강세에 양대 지수 상승 마감. 기관은 코스피·코스...",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8139"
       }
     ],
     "480200": [
